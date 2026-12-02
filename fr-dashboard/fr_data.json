@@ -1,7 +1,7 @@
 {
  "meta": {
-  "week_of": "2026-12-01",
-  "open": 379,
+  "week_of": "2026-12-02",
+  "open": 383,
   "arr_total": 16006854,
   "high_threshold": 60,
   "high_count": 35,
@@ -11,18 +11,10 @@
  },
  "top15": [
   {
-   "key": "FR-216",
-   "summary": "Allow End-User Invitations from Non-Default Blueprint Snapshots",
-   "customer": "Check Point Software - Combined",
-   "arr": 490000,
-   "align": "Enterprise Readiness",
-   "score": 74
-  },
-  {
-   "key": "FR-209",
-   "summary": "Certifications Policies: provide an option to archive the env after so",
-   "customer": "Genesys",
-   "arr": 470007,
+   "key": "FR-171",
+   "summary": "Ability to specify the image size in a markdown file",
+   "customer": "Tyler Technologies",
+   "arr": 321480,
    "align": "Enterprise Readiness",
    "score": 74
   },
@@ -35,12 +27,28 @@
    "score": 74
   },
   {
-   "key": "FR-171",
-   "summary": "Ability to specify the image size in a markdown file",
-   "customer": "Tyler Technologies",
-   "arr": 321480,
+   "key": "FR-209",
+   "summary": "Certifications Policies: provide an option to archive the env after so",
+   "customer": "Genesys",
+   "arr": 470007,
    "align": "Enterprise Readiness",
    "score": 74
+  },
+  {
+   "key": "FR-216",
+   "summary": "Allow End-User Invitations from Non-Default Blueprint Snapshots",
+   "customer": "Check Point Software - Combined",
+   "arr": 490000,
+   "align": "Enterprise Readiness",
+   "score": 74
+  },
+  {
+   "key": "FR-481",
+   "summary": "[Perforce] Viewer Customization APIs",
+   "customer": "Perforce",
+   "arr": 411312,
+   "align": "AI & Automation",
+   "score": 73
   },
   {
    "key": "FR-512",
@@ -56,14 +64,6 @@
    "customer": "Trimble",
    "arr": 495000,
    "align": "Enterprise Readiness",
-   "score": 73
-  },
-  {
-   "key": "FR-481",
-   "summary": "[Perforce] Viewer Customization APIs",
-   "customer": "Perforce",
-   "arr": 411312,
-   "align": "AI & Automation",
    "score": 73
   },
   {
@@ -115,18 +115,18 @@
    "score": 66
   },
   {
-   "key": "FR-204",
-   "summary": "Terraform Output Propagation into VMs",
-   "customer": "Infoblox",
-   "arr": 600000,
+   "key": "FR-174",
+   "summary": "LTI Information API Request",
+   "customer": "Perforce Software",
+   "arr": 411312,
    "align": "AI & Automation",
    "score": 64
   },
   {
-   "key": "FR-205",
-   "summary": "Allow Modification of Policy After Training is In-Progress",
-   "customer": "Infoblox",
-   "arr": 600000,
+   "key": "FR-179",
+   "summary": "Add a description to each Chapter in Guided Journeys",
+   "customer": "Tyler Technologies",
+   "arr": 321480,
    "align": "Enterprise Readiness",
    "score": 64
   }
@@ -142,6 +142,13 @@
      "summary": "Azure Subscription-Level Isolation per Student/Environment",
      "customer": "Infoblox",
      "score": 71,
+     "arr": 600000
+    },
+    {
+     "key": "FR-203",
+     "summary": "Hyperscaler Console Embedding (AWS/Azure/GCP Native in UI)",
+     "customer": "Infoblox",
+     "score": 45,
      "arr": 600000
     },
     {
@@ -173,13 +180,6 @@
      "arr": 600000
     },
     {
-     "key": "FR-413",
-     "summary": "Limit Active Environments per End User Within a Project",
-     "customer": "Infoblox",
-     "score": 48,
-     "arr": 600000
-    },
-    {
      "key": "FR-321",
      "summary": "Better automation pipeline for image and blueprint creation ",
      "customer": "Infoblox",
@@ -191,6 +191,13 @@
      "summary": "Add the ability to use Terraform Modules and variables",
      "customer": "Infoblox",
      "score": 48,
+     "arr": 600000
+    },
+    {
+     "key": "FR-351",
+     "summary": "Granular Permissions - specifically for Webhooks",
+     "customer": "Infoblox",
+     "score": 43,
      "arr": 600000
     },
     {
@@ -208,45 +215,52 @@
      "arr": 600000
     },
     {
-     "key": "FR-203",
-     "summary": "Hyperscaler Console Embedding (AWS/Azure/GCP Native in UI)",
+     "key": "FR-371",
+     "summary": "Ability to hardcode UUID from the UI",
      "customer": "Infoblox",
-     "score": 45,
+     "score": 32,
      "arr": 600000
     },
     {
-     "key": "FR-441",
-     "summary": "Project-Level Permissions for Webhook Management",
+     "key": "FR-372",
+     "summary": "CIFS check control and error visibility from UI",
      "customer": "Infoblox",
-     "score": 44,
+     "score": 32,
      "arr": 600000
     },
     {
-     "key": "FR-351",
-     "summary": "Granular Permissions - specifically for Webhooks",
+     "key": "FR-373",
+     "summary": "VM password policy toggle",
      "customer": "Infoblox",
-     "score": 43,
+     "score": 38,
      "arr": 600000
     },
     {
-     "key": "FR-440",
-     "summary": "Customer-Accessible Platform and Provisioning Logs (Real-Tim",
+     "key": "FR-374",
+     "summary": "Ability to configure a custom UUID",
      "customer": "Infoblox",
-     "score": 42,
+     "score": 32,
      "arr": 600000
     },
     {
-     "key": "FR-444",
-     "summary": "Allow Configuring 8 CPU Cores for VMs from the UI",
+     "key": "FR-397",
+     "summary": "Customer facing Logs and audit trail",
      "customer": "Infoblox",
-     "score": 42,
+     "score": 33,
      "arr": 600000
     },
     {
-     "key": "FR-456",
-     "summary": "Allow Terraform scripts to use variables based on CloudShare",
+     "key": "FR-413",
+     "summary": "Limit Active Environments per End User Within a Project",
      "customer": "Infoblox",
-     "score": 42,
+     "score": 48,
+     "arr": 600000
+    },
+    {
+     "key": "FR-422",
+     "summary": "Customer facing Logs and audit trail",
+     "customer": "Infoblox",
+     "score": 32,
      "arr": 600000
     },
     {
@@ -254,6 +268,13 @@
      "summary": "Multiple Azure tenants",
      "customer": "Infoblox",
      "score": 41,
+     "arr": 600000
+    },
+    {
+     "key": "FR-429",
+     "summary": "Enable Temp passkey for Azure accounts",
+     "customer": "Infoblox",
+     "score": 32,
      "arr": 600000
     },
     {
@@ -271,87 +292,17 @@
      "arr": 600000
     },
     {
-     "key": "FR-443",
-     "summary": "Ability to Configure Multiple NICs on the Same Network from ",
-     "customer": "Infoblox",
-     "score": 39,
-     "arr": 600000
-    },
-    {
-     "key": "FR-373",
-     "summary": "VM password policy toggle",
-     "customer": "Infoblox",
-     "score": 38,
-     "arr": 600000
-    },
-    {
-     "key": "FR-436",
-     "summary": "Per-User Active Environment Limit Across LTI Experiences per",
-     "customer": "Infoblox",
-     "score": 37,
-     "arr": 600000
-    },
-    {
-     "key": "FR-397",
-     "summary": "Customer facing Logs and audit trail",
-     "customer": "Infoblox",
-     "score": 33,
-     "arr": 600000
-    },
-    {
-     "key": "FR-371",
-     "summary": "Ability to hardcode UUID from the UI",
-     "customer": "Infoblox",
-     "score": 32,
-     "arr": 600000
-    },
-    {
-     "key": "FR-372",
-     "summary": "CIFS check control and error visibility from UI",
-     "customer": "Infoblox",
-     "score": 32,
-     "arr": 600000
-    },
-    {
-     "key": "FR-374",
-     "summary": "Ability to configure a custom UUID",
-     "customer": "Infoblox",
-     "score": 32,
-     "arr": 600000
-    },
-    {
-     "key": "FR-422",
-     "summary": "Customer facing Logs and audit trail",
-     "customer": "Infoblox",
-     "score": 32,
-     "arr": 600000
-    },
-    {
-     "key": "FR-429",
-     "summary": "Enable Temp passkey for Azure accounts",
-     "customer": "Infoblox",
-     "score": 32,
-     "arr": 600000
-    },
-    {
-     "key": "FR-439",
-     "summary": "Support Seamless LTI Launch for Existing CloudShare Project ",
-     "customer": "Infoblox",
-     "score": 32,
-     "arr": 600000
-    },
-    {
-     "key": "FR-442",
-     "summary": "Ability to Specify Custom UUID from the UI",
-     "customer": "Infoblox",
-     "score": 32,
-     "arr": 600000
-    },
-    {
      "key": "FR-432",
      "summary": "Maximum Lease Duration for End-User Lab Extensions",
      "customer": "Infoblox",
      "score": 31,
+     "arr": 600000
+    },
+    {
+     "key": "FR-433",
+     "summary": "State Propagation from Prior Automation Steps",
+     "customer": "Infoblox",
+     "score": 27,
      "arr": 600000
     },
     {
@@ -369,10 +320,59 @@
      "arr": 600000
     },
     {
+     "key": "FR-436",
+     "summary": "Per-User Active Environment Limit Across LTI Experiences per",
+     "customer": "Infoblox",
+     "score": 37,
+     "arr": 600000
+    },
+    {
      "key": "FR-438",
      "summary": "Hyperscaler Console Embedding (AWS/Azure/GCP Native in UI)",
      "customer": "Infoblox",
      "score": 31,
+     "arr": 600000
+    },
+    {
+     "key": "FR-439",
+     "summary": "Support Seamless LTI Launch for Existing CloudShare Project ",
+     "customer": "Infoblox",
+     "score": 32,
+     "arr": 600000
+    },
+    {
+     "key": "FR-440",
+     "summary": "Customer-Accessible Platform and Provisioning Logs (Real-Tim",
+     "customer": "Infoblox",
+     "score": 42,
+     "arr": 600000
+    },
+    {
+     "key": "FR-441",
+     "summary": "Project-Level Permissions for Webhook Management",
+     "customer": "Infoblox",
+     "score": 44,
+     "arr": 600000
+    },
+    {
+     "key": "FR-442",
+     "summary": "Ability to Specify Custom UUID from the UI",
+     "customer": "Infoblox",
+     "score": 32,
+     "arr": 600000
+    },
+    {
+     "key": "FR-443",
+     "summary": "Ability to Configure Multiple NICs on the Same Network from ",
+     "customer": "Infoblox",
+     "score": 39,
+     "arr": 600000
+    },
+    {
+     "key": "FR-444",
+     "summary": "Allow Configuring 8 CPU Cores for VMs from the UI",
+     "customer": "Infoblox",
+     "score": 42,
      "arr": 600000
     },
     {
@@ -383,10 +383,10 @@
      "arr": 600000
     },
     {
-     "key": "FR-433",
-     "summary": "State Propagation from Prior Automation Steps",
+     "key": "FR-456",
+     "summary": "Allow Terraform scripts to use variables based on CloudShare",
      "customer": "Infoblox",
-     "score": 27,
+     "score": 42,
      "arr": 600000
     },
     {
@@ -411,13 +411,6 @@
      "arr": 321480
     },
     {
-     "key": "FR-513",
-     "summary": "[Tyler Tech] - ability for Team Managers to upload files to ",
-     "customer": "Tyler Technologies",
-     "score": 64,
-     "arr": 321476
-    },
-    {
      "key": "FR-179",
      "summary": "Add a description to each Chapter in Guided Journeys",
      "customer": "Tyler Technologies",
@@ -439,17 +432,10 @@
      "arr": 321480
     },
     {
-     "key": "FR-498",
-     "summary": "[Tyler Tech] [Guided Journeys] - Links in Guided Journey(s) ",
+     "key": "FR-356",
+     "summary": "AWS Improvements - PEM file and State file access",
      "customer": "Tyler Technologies",
-     "score": 40,
-     "arr": 321480
-    },
-    {
-     "key": "FR-461",
-     "summary": "[Tyler Tech] - Enhanced pace-control options for admins and ",
-     "customer": "Tyler Technologies",
-     "score": 37,
+     "score": 31,
      "arr": 321480
     },
     {
@@ -460,31 +446,17 @@
      "arr": 321480
     },
     {
-     "key": "FR-356",
-     "summary": "AWS Improvements - PEM file and State file access",
+     "key": "FR-461",
+     "summary": "[Tyler Tech] - Enhanced pace-control options for admins and ",
      "customer": "Tyler Technologies",
-     "score": 31,
+     "score": 37,
      "arr": 321480
     },
     {
-     "key": "FR-526",
-     "summary": "[Tyler Tech] [Guided Journeys] - Multiple AI Checks & Contro",
+     "key": "FR-498",
+     "summary": "[Tyler Tech] [Guided Journeys] - Links in Guided Journey(s) ",
      "customer": "Tyler Technologies",
-     "score": 22,
-     "arr": 321480
-    },
-    {
-     "key": "FR-527",
-     "summary": "[Tyler Tech] [Guided Journeys] - Customizable Chapter/Sectio",
-     "customer": "Tyler Technologies",
-     "score": 21,
-     "arr": 321480
-    },
-    {
-     "key": "FR-525",
-     "summary": "[Tyler Tech] [Guided Journeys] - Restore Instructor Console ",
-     "customer": "Tyler Technologies",
-     "score": 20,
+     "score": 40,
      "arr": 321480
     },
     {
@@ -502,6 +474,34 @@
      "arr": 321480
     },
     {
+     "key": "FR-513",
+     "summary": "[Tyler Tech] - ability for Team Managers to upload files to ",
+     "customer": "Tyler Technologies",
+     "score": 64,
+     "arr": 321476
+    },
+    {
+     "key": "FR-525",
+     "summary": "[Tyler Tech] [Guided Journeys] - Restore Instructor Console ",
+     "customer": "Tyler Technologies",
+     "score": 20,
+     "arr": 321480
+    },
+    {
+     "key": "FR-526",
+     "summary": "[Tyler Tech] [Guided Journeys] - Multiple AI Checks & Contro",
+     "customer": "Tyler Technologies",
+     "score": 22,
+     "arr": 321480
+    },
+    {
+     "key": "FR-527",
+     "summary": "[Tyler Tech] [Guided Journeys] - Customizable Chapter/Sectio",
+     "customer": "Tyler Technologies",
+     "score": 21,
+     "arr": 321480
+    },
+    {
      "key": "FR-688",
      "summary": "Tyler Technologies",
      "customer": "Tyler Technologies",
@@ -515,34 +515,6 @@
    "count": 13,
    "arr": 565500,
    "frs": [
-    {
-     "key": "FR-758",
-     "summary": "GPUs for their CloudShare privte VMs",
-     "customer": "Exclusive Networks - France",
-     "score": 51,
-     "arr": 565500
-    },
-    {
-     "key": "FR-360",
-     "summary": "Increase CPU to 8 or 16 core as Self Service",
-     "customer": "Exclusive Networks - France",
-     "score": 48,
-     "arr": 565500
-    },
-    {
-     "key": "FR-733",
-     "summary": "Manage brand settings in a single place (logo + colors)",
-     "customer": "Exclusive Networks - France",
-     "score": 44,
-     "arr": 565500
-    },
-    {
-     "key": "FR-734",
-     "summary": "Granular permissions configuration",
-     "customer": "Exclusive Networks - France",
-     "score": 44,
-     "arr": 565500
-    },
     {
      "key": "FR-163",
      "summary": "Analytics insights into VMs",
@@ -565,20 +537,6 @@
      "arr": 565500
     },
     {
-     "key": "FR-358",
-     "summary": "Networking: improve ability to handle more segmented network",
-     "customer": "Exclusive Networks - France",
-     "score": 33,
-     "arr": 565500
-    },
-    {
-     "key": "FR-411",
-     "summary": "API that queries our data",
-     "customer": "Exclusive Networks - France",
-     "score": 31,
-     "arr": 565500
-    },
-    {
      "key": "FR-339",
      "summary": "Ability to snapshot and provision an env with a VM powered o",
      "customer": "Exclusive Networks - France",
@@ -588,6 +546,27 @@
     {
      "key": "FR-341",
      "summary": "Dashboard/reports: Better dashboards showing project member ",
+     "customer": "Exclusive Networks - France",
+     "score": 31,
+     "arr": 565500
+    },
+    {
+     "key": "FR-358",
+     "summary": "Networking: improve ability to handle more segmented network",
+     "customer": "Exclusive Networks - France",
+     "score": 33,
+     "arr": 565500
+    },
+    {
+     "key": "FR-360",
+     "summary": "Increase CPU to 8 or 16 core as Self Service",
+     "customer": "Exclusive Networks - France",
+     "score": 48,
+     "arr": 565500
+    },
+    {
+     "key": "FR-411",
+     "summary": "API that queries our data",
      "customer": "Exclusive Networks - France",
      "score": 31,
      "arr": 565500
@@ -605,6 +584,27 @@
      "customer": "Exclusive Networks - France",
      "score": null,
      "arr": 0
+    },
+    {
+     "key": "FR-733",
+     "summary": "Manage brand settings in a single place (logo + colors)",
+     "customer": "Exclusive Networks - France",
+     "score": 44,
+     "arr": 565500
+    },
+    {
+     "key": "FR-734",
+     "summary": "Granular permissions configuration",
+     "customer": "Exclusive Networks - France",
+     "score": 44,
+     "arr": 565500
+    },
+    {
+     "key": "FR-758",
+     "summary": "GPUs for their CloudShare privte VMs",
+     "customer": "Exclusive Networks - France",
+     "score": 51,
+     "arr": 565500
     }
    ]
   },
@@ -614,17 +614,31 @@
    "arr": 495000,
    "frs": [
     {
-     "key": "FR-512",
-     "summary": "[Trimble] Issues escaping in new Viewer",
+     "key": "FR-172",
+     "summary": "Conditional Formatting in the Viewer",
      "customer": "Trimble",
-     "score": 73,
+     "score": 46,
      "arr": 495000
     },
     {
-     "key": "FR-517",
-     "summary": "[Trimble] Remapping key to Escape fullscreen",
+     "key": "FR-459",
+     "summary": "[Trimble] Improvments to Guided Journey Imports",
      "customer": "Trimble",
-     "score": 73,
+     "score": 54,
+     "arr": 495000
+    },
+    {
+     "key": "FR-464",
+     "summary": "Backend: Sometime, environments created froma snapshot show ",
+     "customer": "Trimble",
+     "score": 39,
+     "arr": 495000
+    },
+    {
+     "key": "FR-496",
+     "summary": "[Trimble] Saving Class Appearance Customizations to a snapsh",
+     "customer": "Trimble",
+     "score": 48,
      "arr": 495000
     },
     {
@@ -632,6 +646,13 @@
      "summary": "[Trimble] Adding Articulate WebFile to Guided Journeys",
      "customer": "Trimble",
      "score": 64,
+     "arr": 495000
+    },
+    {
+     "key": "FR-502",
+     "summary": "[Trimble] 1:1 Audio Functionality",
+     "customer": "Trimble",
+     "score": 43,
      "arr": 495000
     },
     {
@@ -649,17 +670,10 @@
      "arr": 495000
     },
     {
-     "key": "FR-459",
-     "summary": "[Trimble] Improvments to Guided Journey Imports",
+     "key": "FR-510",
+     "summary": "[Trimble] Reset AI Checks",
      "customer": "Trimble",
-     "score": 54,
-     "arr": 495000
-    },
-    {
-     "key": "FR-496",
-     "summary": "[Trimble] Saving Class Appearance Customizations to a snapsh",
-     "customer": "Trimble",
-     "score": 48,
+     "score": 31,
      "arr": 495000
     },
     {
@@ -670,31 +684,17 @@
      "arr": 495000
     },
     {
-     "key": "FR-172",
-     "summary": "Conditional Formatting in the Viewer",
+     "key": "FR-512",
+     "summary": "[Trimble] Issues escaping in new Viewer",
      "customer": "Trimble",
-     "score": 46,
+     "score": 73,
      "arr": 495000
     },
     {
-     "key": "FR-502",
-     "summary": "[Trimble] 1:1 Audio Functionality",
+     "key": "FR-517",
+     "summary": "[Trimble] Remapping key to Escape fullscreen",
      "customer": "Trimble",
-     "score": 43,
-     "arr": 495000
-    },
-    {
-     "key": "FR-464",
-     "summary": "Backend: Sometime, environments created froma snapshot show ",
-     "customer": "Trimble",
-     "score": 39,
-     "arr": 495000
-    },
-    {
-     "key": "FR-510",
-     "summary": "[Trimble] Reset AI Checks",
-     "customer": "Trimble",
-     "score": 31,
+     "score": 73,
      "arr": 495000
     },
     {
@@ -707,311 +707,17 @@
    ]
   },
   {
-   "customer": "Zscaler",
-   "count": 10,
-   "arr": 900000,
-   "frs": [
-    {
-     "key": "FR-566",
-     "summary": "Customize environment deletion reminder email",
-     "customer": "Zscaler",
-     "score": 61,
-     "arr": 900000
-    },
-    {
-     "key": "FR-584",
-     "summary": "CloudShare Filters in the Experience View",
-     "customer": "Zscaler",
-     "score": 47,
-     "arr": 900000
-    },
-    {
-     "key": "FR-747",
-     "summary": "Progress Indicator for Suspended Environments",
-     "customer": "Zscaler",
-     "score": 36,
-     "arr": 900000
-    },
-    {
-     "key": "FR-605",
-     "summary": "Disable chat function at the experience level",
-     "customer": "Zscaler",
-     "score": 35,
-     "arr": 900000
-    },
-    {
-     "key": "FR-552",
-     "summary": "Dynamic MAC: Build a proper feature to provision unique MAC ",
-     "customer": "Zscaler",
-     "score": 31,
-     "arr": 900000
-    },
-    {
-     "key": "FR-554",
-     "summary": "Ability to snapshot and provision an env with a VM powered o",
-     "customer": "Zscaler",
-     "score": 31,
-     "arr": 900000
-    },
-    {
-     "key": "FR-555",
-     "summary": "Internal NTP Server",
-     "customer": "Zscaler",
-     "score": 31,
-     "arr": 900000
-    },
-    {
-     "key": "FR-565",
-     "summary": "Better email control and content including webhook notificat",
-     "customer": "Zscaler",
-     "score": 31,
-     "arr": 900000
-    },
-    {
-     "key": "FR-568",
-     "summary": "Zscaler use.cloudshare.com site hosted in multiple regions",
-     "customer": "Zscaler",
-     "score": 31,
-     "arr": 900000
-    },
-    {
-     "key": "FR-692",
-     "summary": "Zscaler",
-     "customer": "Zscaler",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Watchguard Technologies, Inc.",
-   "count": 10,
-   "arr": 33286,
-   "frs": [
-    {
-     "key": "FR-200",
-     "summary": "[Watchguard Technologies] Set Determined Customized Password",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 46,
-     "arr": 33286
-    },
-    {
-     "key": "FR-218",
-     "summary": "[Watchguard Technologies] API Request",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 41,
-     "arr": 33286
-    },
-    {
-     "key": "FR-731",
-     "summary": "Hide/Show individual Chapters and Sections - Guided Journey",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 33,
-     "arr": 33286
-    },
-    {
-     "key": "FR-730",
-     "summary": "Add or Remove Guided Journeys once a class has commenced",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 28,
-     "arr": 33286
-    },
-    {
-     "key": "FR-585",
-     "summary": "Replace/switch guided journey mid-training",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 22,
-     "arr": 33286
-    },
-    {
-     "key": "FR-729",
-     "summary": "Multiple Guided Journeys",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 21,
-     "arr": 33286
-    },
-    {
-     "key": "FR-755",
-     "summary": "Image hover behavior",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 21,
-     "arr": 33286
-    },
-    {
-     "key": "FR-322",
-     "summary": "[Watchguard Technologies] Virtual TPM (vTPM) within VM",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 16,
-     "arr": 33286
-    },
-    {
-     "key": "FR-455",
-     "summary": "Instructor-controlled \"Hide/Show\" option (\"instructor lock\")",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 12,
-     "arr": 33286
-    },
-    {
-     "key": "FR-690",
-     "summary": "Watchguard Technologies, Inc.",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Cyberhaven",
-   "count": 10,
-   "arr": 14820,
-   "frs": [
-    {
-     "key": "FR-469",
-     "summary": "[Cyberhaven] Improving External ID Advanced Field",
-     "customer": "Cyberhaven",
-     "score": 57,
-     "arr": 14820
-    },
-    {
-     "key": "FR-178",
-     "summary": "Improving External ID Advanced Field",
-     "customer": "Cyberhaven",
-     "score": 48,
-     "arr": 14820
-    },
-    {
-     "key": "FR-185",
-     "summary": "Extended Early Access Time",
-     "customer": "Cyberhaven",
-     "score": 36,
-     "arr": 14820
-    },
-    {
-     "key": "FR-524",
-     "summary": "[Cyberhaven] Project/Blueprint Level Custom Email Invites",
-     "customer": "Cyberhaven",
-     "score": 34,
-     "arr": 14820
-    },
-    {
-     "key": "FR-183",
-     "summary": "Default to full Screen for VMs",
-     "customer": "Cyberhaven",
-     "score": 34,
-     "arr": 14820
-    },
-    {
-     "key": "FR-192",
-     "summary": "Project/Blueprint Level Custom Email Invites",
-     "customer": "Cyberhaven",
-     "score": 34,
-     "arr": 14820
-    },
-    {
-     "key": "FR-520",
-     "summary": "[Cyberhaven] RBAC - Easier way to add Account Admins",
-     "customer": "Cyberhaven",
-     "score": 31,
-     "arr": 14820
-    },
-    {
-     "key": "FR-447",
-     "summary": "Disable Clipboard from Viewer settings",
-     "customer": "Cyberhaven",
-     "score": 13,
-     "arr": 14820
-    },
-    {
-     "key": "FR-522",
-     "summary": "[Cyberhaven] Disable Clipboard from Viewer settings",
-     "customer": "Cyberhaven",
-     "score": 13,
-     "arr": 14820
-    },
-    {
-     "key": "FR-636",
-     "summary": "Cyberhaven",
-     "customer": "Cyberhaven",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Crowdstrike - Marketing AWS",
-   "count": 9,
-   "arr": 1321652,
-   "frs": [
-    {
-     "key": "FR-599",
-     "summary": "[CRWD] SIEM integration spike – HEC-based audit/security log",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 48,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-191",
-     "summary": "Webhook - Training/Sales Experience deleted",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 48,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-601",
-     "summary": "[CRWD] Mask API token in user profile; reveal only via rotat",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 47,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-490",
-     "summary": "[CRWD] Reduce AWS Account Onboarding Friction",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 42,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-325",
-     "summary": "Standbys for AWS",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 31,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-460",
-     "summary": "[CRWD FR] Salesforce integration",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 29,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-493",
-     "summary": "[CRWD] Add and Enrich Webhooks with Relevant Context",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 24,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-478",
-     "summary": "[CRWD] The ability to revert AWS environments",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 17,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-634",
-     "summary": "Crowdstrike - Marketing AWS",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
    "customer": "No customer",
-   "count": 8,
+   "count": 12,
    "arr": 495000,
    "frs": [
+    {
+     "key": "FR-528",
+     "summary": "New Instructor Console: there seems to be no way to extend a",
+     "customer": "No customer",
+     "score": 6,
+     "arr": 0
+    },
     {
      "key": "FR-719",
      "summary": "[Trimble] External Meeting Link Enhancement",
@@ -1031,13 +737,6 @@
      "summary": "EVOLVE MEP - CPU Clock Speed Request",
      "customer": "No customer",
      "score": 7,
-     "arr": 0
-    },
-    {
-     "key": "FR-528",
-     "summary": "New Instructor Console: there seems to be no way to extend a",
-     "customer": "No customer",
-     "score": 6,
      "arr": 0
     },
     {
@@ -1067,6 +766,335 @@
      "customer": "No customer",
      "score": null,
      "arr": 0
+    },
+    {
+     "key": "FR-767",
+     "summary": "[CRWD] API keys Phase 1: update the public API v3 credential",
+     "customer": "No customer",
+     "score": null,
+     "arr": 0
+    },
+    {
+     "key": "FR-768",
+     "summary": "[CRWD] API keys: API v4 endpoints to list, read and revoke t",
+     "customer": "No customer",
+     "score": null,
+     "arr": 0
+    },
+    {
+     "key": "FR-769",
+     "summary": "[CRWD] API keys: API tests for the v4 API key endpoints — Te",
+     "customer": "No customer",
+     "score": null,
+     "arr": 0
+    },
+    {
+     "key": "FR-771",
+     "summary": "[CRWD] API keys: EmailSender template for the API key expiry",
+     "customer": "No customer",
+     "score": null,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "Zscaler",
+   "count": 10,
+   "arr": 900000,
+   "frs": [
+    {
+     "key": "FR-552",
+     "summary": "Dynamic MAC: Build a proper feature to provision unique MAC ",
+     "customer": "Zscaler",
+     "score": 31,
+     "arr": 900000
+    },
+    {
+     "key": "FR-554",
+     "summary": "Ability to snapshot and provision an env with a VM powered o",
+     "customer": "Zscaler",
+     "score": 31,
+     "arr": 900000
+    },
+    {
+     "key": "FR-555",
+     "summary": "Internal NTP Server",
+     "customer": "Zscaler",
+     "score": 31,
+     "arr": 900000
+    },
+    {
+     "key": "FR-565",
+     "summary": "Better email control and content including webhook notificat",
+     "customer": "Zscaler",
+     "score": 31,
+     "arr": 900000
+    },
+    {
+     "key": "FR-566",
+     "summary": "Customize environment deletion reminder email",
+     "customer": "Zscaler",
+     "score": 61,
+     "arr": 900000
+    },
+    {
+     "key": "FR-568",
+     "summary": "Zscaler use.cloudshare.com site hosted in multiple regions",
+     "customer": "Zscaler",
+     "score": 31,
+     "arr": 900000
+    },
+    {
+     "key": "FR-584",
+     "summary": "CloudShare Filters in the Experience View",
+     "customer": "Zscaler",
+     "score": 47,
+     "arr": 900000
+    },
+    {
+     "key": "FR-605",
+     "summary": "Disable chat function at the experience level",
+     "customer": "Zscaler",
+     "score": 35,
+     "arr": 900000
+    },
+    {
+     "key": "FR-692",
+     "summary": "Zscaler",
+     "customer": "Zscaler",
+     "score": null,
+     "arr": 0
+    },
+    {
+     "key": "FR-747",
+     "summary": "Progress Indicator for Suspended Environments",
+     "customer": "Zscaler",
+     "score": 36,
+     "arr": 900000
+    }
+   ]
+  },
+  {
+   "customer": "Watchguard Technologies, Inc.",
+   "count": 10,
+   "arr": 33286,
+   "frs": [
+    {
+     "key": "FR-200",
+     "summary": "[Watchguard Technologies] Set Determined Customized Password",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 46,
+     "arr": 33286
+    },
+    {
+     "key": "FR-218",
+     "summary": "[Watchguard Technologies] API Request",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 41,
+     "arr": 33286
+    },
+    {
+     "key": "FR-322",
+     "summary": "[Watchguard Technologies] Virtual TPM (vTPM) within VM",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 16,
+     "arr": 33286
+    },
+    {
+     "key": "FR-455",
+     "summary": "Instructor-controlled \"Hide/Show\" option (\"instructor lock\")",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 12,
+     "arr": 33286
+    },
+    {
+     "key": "FR-585",
+     "summary": "Replace/switch guided journey mid-training",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 22,
+     "arr": 33286
+    },
+    {
+     "key": "FR-690",
+     "summary": "Watchguard Technologies, Inc.",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": null,
+     "arr": 0
+    },
+    {
+     "key": "FR-729",
+     "summary": "Multiple Guided Journeys",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 21,
+     "arr": 33286
+    },
+    {
+     "key": "FR-730",
+     "summary": "Add or Remove Guided Journeys once a class has commenced",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 28,
+     "arr": 33286
+    },
+    {
+     "key": "FR-731",
+     "summary": "Hide/Show individual Chapters and Sections - Guided Journey",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 33,
+     "arr": 33286
+    },
+    {
+     "key": "FR-755",
+     "summary": "Image hover behavior",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 21,
+     "arr": 33286
+    }
+   ]
+  },
+  {
+   "customer": "Cyberhaven",
+   "count": 10,
+   "arr": 14820,
+   "frs": [
+    {
+     "key": "FR-178",
+     "summary": "Improving External ID Advanced Field",
+     "customer": "Cyberhaven",
+     "score": 48,
+     "arr": 14820
+    },
+    {
+     "key": "FR-183",
+     "summary": "Default to full Screen for VMs",
+     "customer": "Cyberhaven",
+     "score": 34,
+     "arr": 14820
+    },
+    {
+     "key": "FR-185",
+     "summary": "Extended Early Access Time",
+     "customer": "Cyberhaven",
+     "score": 36,
+     "arr": 14820
+    },
+    {
+     "key": "FR-192",
+     "summary": "Project/Blueprint Level Custom Email Invites",
+     "customer": "Cyberhaven",
+     "score": 34,
+     "arr": 14820
+    },
+    {
+     "key": "FR-447",
+     "summary": "Disable Clipboard from Viewer settings",
+     "customer": "Cyberhaven",
+     "score": 13,
+     "arr": 14820
+    },
+    {
+     "key": "FR-469",
+     "summary": "[Cyberhaven] Improving External ID Advanced Field",
+     "customer": "Cyberhaven",
+     "score": 57,
+     "arr": 14820
+    },
+    {
+     "key": "FR-520",
+     "summary": "[Cyberhaven] RBAC - Easier way to add Account Admins",
+     "customer": "Cyberhaven",
+     "score": 31,
+     "arr": 14820
+    },
+    {
+     "key": "FR-522",
+     "summary": "[Cyberhaven] Disable Clipboard from Viewer settings",
+     "customer": "Cyberhaven",
+     "score": 13,
+     "arr": 14820
+    },
+    {
+     "key": "FR-524",
+     "summary": "[Cyberhaven] Project/Blueprint Level Custom Email Invites",
+     "customer": "Cyberhaven",
+     "score": 34,
+     "arr": 14820
+    },
+    {
+     "key": "FR-636",
+     "summary": "Cyberhaven",
+     "customer": "Cyberhaven",
+     "score": null,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "Crowdstrike - Marketing AWS",
+   "count": 9,
+   "arr": 1321652,
+   "frs": [
+    {
+     "key": "FR-191",
+     "summary": "Webhook - Training/Sales Experience deleted",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 48,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-325",
+     "summary": "Standbys for AWS",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 31,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-460",
+     "summary": "[CRWD FR] Salesforce integration",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 29,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-478",
+     "summary": "[CRWD] The ability to revert AWS environments",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 17,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-490",
+     "summary": "[CRWD] Reduce AWS Account Onboarding Friction",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 42,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-493",
+     "summary": "[CRWD] Add and Enrich Webhooks with Relevant Context",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 24,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-599",
+     "summary": "[CRWD] SIEM integration spike – HEC-based audit/security log",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 48,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-601",
+     "summary": "[CRWD] Mask API token in user profile; reveal only via rotat",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 47,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-634",
+     "summary": "Crowdstrike - Marketing AWS",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": null,
+     "arr": 0
     }
    ]
   },
@@ -1083,10 +1111,10 @@
      "arr": 220320
     },
     {
-     "key": "FR-378",
-     "summary": "High Priority - Improve the performance of copying snapshots",
+     "key": "FR-330",
+     "summary": "Webhook- env ready",
      "customer": "AlgoSec - Training",
-     "score": 33,
+     "score": 31,
      "arr": 220320
     },
     {
@@ -1104,15 +1132,15 @@
      "arr": 220320
     },
     {
-     "key": "FR-407",
-     "summary": "Add Instructor Console Support Ticket Submission and Trackin",
+     "key": "FR-378",
+     "summary": "High Priority - Improve the performance of copying snapshots",
      "customer": "AlgoSec - Training",
-     "score": 31,
+     "score": 33,
      "arr": 220320
     },
     {
-     "key": "FR-330",
-     "summary": "Webhook- env ready",
+     "key": "FR-407",
+     "summary": "Add Instructor Console Support Ticket Submission and Trackin",
      "customer": "AlgoSec - Training",
      "score": 31,
      "arr": 220320
@@ -1132,13 +1160,6 @@
    "arr": 15360,
    "frs": [
     {
-     "key": "FR-175",
-     "summary": "Issues Customizing Invitation Email",
-     "customer": "Revalize",
-     "score": 34,
-     "arr": 15360
-    },
-    {
      "key": "FR-161",
      "summary": "Calendar Invites in Custom Email",
      "customer": "Revalize",
@@ -1153,10 +1174,10 @@
      "arr": 15360
     },
     {
-     "key": "FR-492",
-     "summary": "[Revalize] Calendar Invites in Custom Email",
+     "key": "FR-175",
+     "summary": "Issues Customizing Invitation Email",
      "customer": "Revalize",
-     "score": 26,
+     "score": 34,
      "arr": 15360
     },
     {
@@ -1171,6 +1192,13 @@
      "summary": "[Revalize] Custom Email Improvements",
      "customer": "Revalize",
      "score": 11,
+     "arr": 15360
+    },
+    {
+     "key": "FR-492",
+     "summary": "[Revalize] Calendar Invites in Custom Email",
+     "customer": "Revalize",
+     "score": 26,
      "arr": 15360
     },
     {
@@ -1209,13 +1237,6 @@
      "arr": 83067
     },
     {
-     "key": "FR-735",
-     "summary": "Connect hardware to CS via USB",
-     "customer": "Thales",
-     "score": 37,
-     "arr": 83067
-    },
-    {
      "key": "FR-311",
      "summary": "AV session recording",
      "customer": "Thales",
@@ -1228,6 +1249,13 @@
      "customer": "Thales",
      "score": null,
      "arr": 0
+    },
+    {
+     "key": "FR-735",
+     "summary": "Connect hardware to CS via USB",
+     "customer": "Thales",
+     "score": 37,
+     "arr": 83067
     }
    ]
   },
@@ -1237,10 +1265,10 @@
    "arr": 64260,
    "frs": [
     {
-     "key": "FR-766",
-     "summary": "[ExtraHop] CloudShare → CTFd auto-login broker",
+     "key": "FR-366",
+     "summary": "Customised Emails - send from address",
      "customer": "ExtraHop",
-     "score": 37,
+     "score": 31,
      "arr": 64260
     },
     {
@@ -1265,18 +1293,18 @@
      "arr": 64260
     },
     {
-     "key": "FR-366",
-     "summary": "Customised Emails - send from address",
-     "customer": "ExtraHop",
-     "score": 31,
-     "arr": 64260
-    },
-    {
      "key": "FR-643",
      "summary": "ExtraHop",
      "customer": "ExtraHop",
      "score": null,
      "arr": 0
+    },
+    {
+     "key": "FR-766",
+     "summary": "[ExtraHop] CloudShare → CTFd auto-login broker",
+     "customer": "ExtraHop",
+     "score": 37,
+     "arr": 64260
     }
    ]
   },
@@ -1300,17 +1328,17 @@
      "arr": 650000
     },
     {
-     "key": "FR-451",
-     "summary": "Upload hash check",
-     "customer": "Kaspersky Combined",
-     "score": 32,
-     "arr": 650000
-    },
-    {
      "key": "FR-347",
      "summary": "Enable customers to \"Assign\" blueprints across projects in d",
      "customer": "Kaspersky Combined",
      "score": 31,
+     "arr": 650000
+    },
+    {
+     "key": "FR-451",
+     "summary": "Upload hash check",
+     "customer": "Kaspersky Combined",
+     "score": 32,
      "arr": 650000
     },
     {
@@ -1328,6 +1356,13 @@
    "arr": 470007,
    "frs": [
     {
+     "key": "FR-162",
+     "summary": "Mobile companion app",
+     "customer": "Genesys",
+     "score": 48,
+     "arr": 470007
+    },
+    {
      "key": "FR-209",
      "summary": "Certifications Policies: provide an option to archive the en",
      "customer": "Genesys",
@@ -1339,13 +1374,6 @@
      "summary": "Certifications: envs provisioned from non-default snapshot i",
      "customer": "Genesys",
      "score": 68,
-     "arr": 470007
-    },
-    {
-     "key": "FR-162",
-     "summary": "Mobile companion app",
-     "customer": "Genesys",
-     "score": 48,
      "arr": 470007
     },
     {
@@ -1377,20 +1405,6 @@
      "arr": 411312
     },
     {
-     "key": "FR-486",
-     "summary": "[Perforce] Clear Class Chat",
-     "customer": "Perforce",
-     "score": 72,
-     "arr": 411312
-    },
-    {
-     "key": "FR-487",
-     "summary": "[Perforce] Disabling/customizing Email Reminders",
-     "customer": "Perforce",
-     "score": 72,
-     "arr": 411312
-    },
-    {
      "key": "FR-482",
      "summary": "[Perforce] Self Service VM Icon Change",
      "customer": "Perforce",
@@ -1403,6 +1417,20 @@
      "customer": "Perforce",
      "score": 64,
      "arr": 411312
+    },
+    {
+     "key": "FR-486",
+     "summary": "[Perforce] Clear Class Chat",
+     "customer": "Perforce",
+     "score": 72,
+     "arr": 411312
+    },
+    {
+     "key": "FR-487",
+     "summary": "[Perforce] Disabling/customizing Email Reminders",
+     "customer": "Perforce",
+     "score": 72,
+     "arr": 411312
     }
    ]
   },
@@ -1412,20 +1440,6 @@
    "arr": 250000,
    "frs": [
     {
-     "key": "FR-473",
-     "summary": "Learning Tree - Cloud Folders to multi-region",
-     "customer": "Learning Tree International",
-     "score": 44,
-     "arr": 250000
-    },
-    {
-     "key": "FR-556",
-     "summary": "Ability to manage Guided Journey repo and tasks via API",
-     "customer": "Learning Tree International",
-     "score": 41,
-     "arr": 250000
-    },
-    {
      "key": "FR-472",
      "summary": "Learning Tree - multi region pre-configured environments",
      "customer": "Learning Tree International",
@@ -1433,10 +1447,24 @@
      "arr": 250000
     },
     {
+     "key": "FR-473",
+     "summary": "Learning Tree - Cloud Folders to multi-region",
+     "customer": "Learning Tree International",
+     "score": 44,
+     "arr": 250000
+    },
+    {
      "key": "FR-476",
      "summary": "[Learning Tree]  Ability for students (and proj managers) to",
      "customer": "Learning Tree International",
      "score": 39,
+     "arr": 250000
+    },
+    {
+     "key": "FR-556",
+     "summary": "Ability to manage Guided Journey repo and tasks via API",
+     "customer": "Learning Tree International",
+     "score": 41,
      "arr": 250000
     },
     {
@@ -1468,17 +1496,17 @@
      "arr": 95171
     },
     {
-     "key": "FR-335",
-     "summary": "Better blueprint/project management",
-     "customer": "DigiCert",
-     "score": 31,
-     "arr": 95171
-    },
-    {
      "key": "FR-332",
      "summary": "Export In Class Analytics",
      "customer": "DigiCert",
      "score": 30,
+     "arr": 95171
+    },
+    {
+     "key": "FR-335",
+     "summary": "Better blueprint/project management",
+     "customer": "DigiCert",
+     "score": 31,
      "arr": 95171
     },
     {
@@ -1545,17 +1573,17 @@
      "arr": 490000
     },
     {
-     "key": "FR-532",
-     "summary": "Accelerate Migration - Gap from Classic",
-     "customer": "Check Point Software - Combined",
-     "score": 48,
-     "arr": 490000
-    },
-    {
      "key": "FR-421",
      "summary": "Cross-Data Center VM Migration",
      "customer": "Check Point Software - Combined",
      "score": 31,
+     "arr": 490000
+    },
+    {
+     "key": "FR-532",
+     "summary": "Accelerate Migration - Gap from Classic",
+     "customer": "Check Point Software - Combined",
+     "score": 48,
      "arr": 490000
     },
     {
@@ -1573,10 +1601,10 @@
    "arr": 411312,
    "frs": [
     {
-     "key": "FR-193",
-     "summary": "Disabling/customizing Email Reminders",
+     "key": "FR-165",
+     "summary": "Clear Class Chat",
      "customer": "Perforce Software",
-     "score": 74,
+     "score": 61,
      "arr": 411312
     },
     {
@@ -1587,10 +1615,10 @@
      "arr": 411312
     },
     {
-     "key": "FR-165",
-     "summary": "Clear Class Chat",
+     "key": "FR-193",
+     "summary": "Disabling/customizing Email Reminders",
      "customer": "Perforce Software",
-     "score": 61,
+     "score": 74,
      "arr": 411312
     },
     {
@@ -1678,17 +1706,17 @@
    "arr": 183600,
    "frs": [
     {
-     "key": "FR-343",
-     "summary": "Customer-facing Reporting on User Actions (logs/audit trail)",
-     "customer": "Infios (Koerber Supply Chain)",
-     "score": 43,
-     "arr": 183600
-    },
-    {
      "key": "FR-323",
      "summary": "Duplicate blueprint(s) from bp list without opening environm",
      "customer": "Infios (Koerber Supply Chain)",
      "score": 38,
+     "arr": 183600
+    },
+    {
+     "key": "FR-343",
+     "summary": "Customer-facing Reporting on User Actions (logs/audit trail)",
+     "customer": "Infios (Koerber Supply Chain)",
+     "score": 43,
      "arr": 183600
     },
     {
@@ -1713,13 +1741,6 @@
    "arr": 175560,
    "frs": [
     {
-     "key": "FR-717",
-     "summary": "[BeyondTrust] - Dynamic Region Assignment AWS",
-     "customer": "BeyondTrust",
-     "score": 37,
-     "arr": 175560
-    },
-    {
      "key": "FR-606",
      "summary": "[BeyondTrust] - Email Invites From cx Email Adddress",
      "customer": "BeyondTrust",
@@ -1739,6 +1760,48 @@
      "customer": "BeyondTrust",
      "score": null,
      "arr": 0
+    },
+    {
+     "key": "FR-717",
+     "summary": "[BeyondTrust] - Dynamic Region Assignment AWS",
+     "customer": "BeyondTrust",
+     "score": 37,
+     "arr": 175560
+    }
+   ]
+  },
+  {
+   "customer": "SailPoint Technologies",
+   "count": 4,
+   "arr": 83424,
+   "frs": [
+    {
+     "key": "FR-208",
+     "summary": "Changing Main instructor in Training experiences",
+     "customer": "SailPoint Technologies",
+     "score": 61,
+     "arr": 83424
+    },
+    {
+     "key": "FR-408",
+     "summary": "Controlled Re-Enrollment for Training Experiences",
+     "customer": "SailPoint Technologies",
+     "score": 24,
+     "arr": 83424
+    },
+    {
+     "key": "FR-677",
+     "summary": "SailPoint Technologies",
+     "customer": "SailPoint Technologies",
+     "score": null,
+     "arr": 0
+    },
+    {
+     "key": "FR-770",
+     "summary": "Get rid of end user profiles",
+     "customer": "SailPoint Technologies",
+     "score": 26,
+     "arr": 83424
     }
    ]
   },
@@ -1783,17 +1846,17 @@
    "arr": 47392,
    "frs": [
     {
-     "key": "FR-553",
-     "summary": "Can the MAC address type be static by default?",
-     "customer": "Exclusive Networks",
-     "score": 48,
-     "arr": 47392
-    },
-    {
      "key": "FR-466",
      "summary": "[FR] Snapshot with Shutdown/Powered Off VMs",
      "customer": "Exclusive Networks",
      "score": 45,
+     "arr": 47392
+    },
+    {
+     "key": "FR-505",
+     "summary": "[Exclusive Networks, Kaspersky FR] Blueprints can be shared ",
+     "customer": "Exclusive Networks",
+     "score": 13,
      "arr": 47392
     },
     {
@@ -1804,10 +1867,10 @@
      "arr": 47392
     },
     {
-     "key": "FR-505",
-     "summary": "[Exclusive Networks, Kaspersky FR] Blueprints can be shared ",
+     "key": "FR-553",
+     "summary": "Can the MAC address type be static by default?",
      "customer": "Exclusive Networks",
-     "score": 13,
+     "score": 48,
      "arr": 47392
     }
    ]
@@ -1817,13 +1880,6 @@
    "count": 4,
    "arr": 43932,
    "frs": [
-    {
-     "key": "FR-497",
-     "summary": "When an end user logs out of CloudShare, the runtime timer o",
-     "customer": "City & Guilds",
-     "score": 35,
-     "arr": 43932
-    },
     {
      "key": "FR-222",
      "summary": "Accessibility Zoom in function",
@@ -1837,6 +1893,13 @@
      "customer": "City & Guilds",
      "score": 31,
      "arr": 42624
+    },
+    {
+     "key": "FR-497",
+     "summary": "When an end user logs out of CloudShare, the runtime timer o",
+     "customer": "City & Guilds",
+     "score": 35,
+     "arr": 43932
     },
     {
      "key": "FR-630",
@@ -1860,17 +1923,17 @@
      "arr": 42228
     },
     {
-     "key": "FR-409",
-     "summary": "[MCCi] Disable all users login access at tenant level",
-     "customer": "MCCi",
-     "score": 14,
-     "arr": 42228
-    },
-    {
      "key": "FR-390",
      "summary": "[MCCi] Date Created Field - Environment List",
      "customer": "MCCi",
      "score": 11,
+     "arr": 42228
+    },
+    {
+     "key": "FR-409",
+     "summary": "[MCCi] Disable all users login access at tenant level",
+     "customer": "MCCi",
+     "score": 14,
      "arr": 42228
     },
     {
@@ -1923,20 +1986,6 @@
    "arr": 35880,
    "frs": [
     {
-     "key": "FR-375",
-     "summary": "High Priority - Improve the performance of copying snapshots",
-     "customer": "Check Point Software - TAC PS",
-     "score": 32,
-     "arr": 35880
-    },
-    {
-     "key": "FR-376",
-     "summary": "High Priority - Improve the performance of copying snapshots",
-     "customer": "Check Point Software - TAC PS",
-     "score": 31,
-     "arr": 35880
-    },
-    {
      "key": "FR-338",
      "summary": "Ability to snapshot and provision an env with a VM powered o",
      "customer": "Check Point Software - TAC PS",
@@ -1949,6 +1998,20 @@
      "customer": "Check Point Software - TAC PS",
      "score": 16,
      "arr": 35880
+    },
+    {
+     "key": "FR-375",
+     "summary": "High Priority - Improve the performance of copying snapshots",
+     "customer": "Check Point Software - TAC PS",
+     "score": 32,
+     "arr": 35880
+    },
+    {
+     "key": "FR-376",
+     "summary": "High Priority - Improve the performance of copying snapshots",
+     "customer": "Check Point Software - TAC PS",
+     "score": 31,
+     "arr": 35880
     }
    ]
   },
@@ -1957,13 +2020,6 @@
    "count": 4,
    "arr": 12000,
    "frs": [
-    {
-     "key": "FR-316",
-     "summary": "Better automation pipeline for internal infrastructure deplo",
-     "customer": "Cribl",
-     "score": 50,
-     "arr": 12000
-    },
     {
      "key": "FR-170",
      "summary": "RBAC permission for assigned blueprints to stop snapshotting",
@@ -1979,37 +2035,16 @@
      "arr": 12000
     },
     {
+     "key": "FR-316",
+     "summary": "Better automation pipeline for internal infrastructure deplo",
+     "customer": "Cribl",
+     "score": 50,
+     "arr": 12000
+    },
+    {
      "key": "FR-633",
      "summary": "Cribl",
      "customer": "Cribl",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "One Identity",
-   "count": 3,
-   "arr": 561600,
-   "frs": [
-    {
-     "key": "FR-563",
-     "summary": "Feature request (details needed)",
-     "customer": "One Identity",
-     "score": 60,
-     "arr": 561600
-    },
-    {
-     "key": "FR-764",
-     "summary": "One Identity - Protecting BP snapshot ",
-     "customer": "One Identity",
-     "score": 35,
-     "arr": 0
-    },
-    {
-     "key": "FR-765",
-     "summary": "One Identity",
-     "customer": "One Identity",
      "score": null,
      "arr": 0
     }
@@ -2020,13 +2055,6 @@
    "count": 3,
    "arr": 335491,
    "frs": [
-    {
-     "key": "FR-746",
-     "summary": "Native Collapsable Sections - GJ",
-     "customer": "Omnicell",
-     "score": 35,
-     "arr": 335491
-    },
     {
      "key": "FR-406",
      "summary": "[Omnicell] Tie a static URL to a login/student's account",
@@ -2040,6 +2068,13 @@
      "customer": "Omnicell",
      "score": null,
      "arr": 0
+    },
+    {
+     "key": "FR-746",
+     "summary": "Native Collapsable Sections - GJ",
+     "customer": "Omnicell",
+     "score": 35,
+     "arr": 335491
     }
    ]
   },
@@ -2056,18 +2091,18 @@
      "arr": 125280
     },
     {
-     "key": "FR-718",
-     "summary": "Time Based Controls",
-     "customer": "Ciena - Training",
-     "score": 28,
-     "arr": 125280
-    },
-    {
      "key": "FR-629",
      "summary": "Ciena - Training",
      "customer": "Ciena - Training",
      "score": null,
      "arr": 0
+    },
+    {
+     "key": "FR-718",
+     "summary": "Time Based Controls",
+     "customer": "Ciena - Training",
+     "score": 28,
+     "arr": 125280
     }
    ]
   },
@@ -2094,34 +2129,6 @@
      "key": "FR-638",
      "summary": "Deltek Consulting",
      "customer": "Deltek Consulting",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "SailPoint Technologies",
-   "count": 3,
-   "arr": 83424,
-   "frs": [
-    {
-     "key": "FR-208",
-     "summary": "Changing Main instructor in Training experiences",
-     "customer": "SailPoint Technologies",
-     "score": 61,
-     "arr": 83424
-    },
-    {
-     "key": "FR-408",
-     "summary": "Controlled Re-Enrollment for Training Experiences",
-     "customer": "SailPoint Technologies",
-     "score": 24,
-     "arr": 83424
-    },
-    {
-     "key": "FR-677",
-     "summary": "SailPoint Technologies",
-     "customer": "SailPoint Technologies",
      "score": null,
      "arr": 0
     }
@@ -2156,50 +2163,22 @@
    ]
   },
   {
-   "customer": "SAI360",
-   "count": 3,
-   "arr": 64440,
-   "frs": [
-    {
-     "key": "FR-727",
-     "summary": "Native integration with power automate",
-     "customer": "SAI360",
-     "score": 36,
-     "arr": 64440
-    },
-    {
-     "key": "FR-720",
-     "summary": "Do not require all collaboration tools to be on for assistan",
-     "customer": "SAI360",
-     "score": 35,
-     "arr": 64440
-    },
-    {
-     "key": "FR-676",
-     "summary": "SAI360",
-     "customer": "SAI360",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
    "customer": "BWise B.V. (SAI360)",
    "count": 3,
    "arr": 64440,
    "frs": [
     {
-     "key": "FR-410",
-     "summary": "Guided Journey Improvements",
-     "customer": "BWise B.V. (SAI360)",
-     "score": 31,
-     "arr": 64440
-    },
-    {
      "key": "FR-369",
      "summary": "Team Integration",
      "customer": "BWise B.V. (SAI360)",
      "score": 21,
+     "arr": 64440
+    },
+    {
+     "key": "FR-410",
+     "summary": "Guided Journey Improvements",
+     "customer": "BWise B.V. (SAI360)",
+     "score": 31,
      "arr": 64440
     },
     {
@@ -2212,10 +2191,45 @@
    ]
   },
   {
+   "customer": "SAI360",
+   "count": 3,
+   "arr": 64440,
+   "frs": [
+    {
+     "key": "FR-676",
+     "summary": "SAI360",
+     "customer": "SAI360",
+     "score": null,
+     "arr": 0
+    },
+    {
+     "key": "FR-720",
+     "summary": "Do not require all collaboration tools to be on for assistan",
+     "customer": "SAI360",
+     "score": 35,
+     "arr": 64440
+    },
+    {
+     "key": "FR-727",
+     "summary": "Native integration with power automate",
+     "customer": "SAI360",
+     "score": 36,
+     "arr": 64440
+    }
+   ]
+  },
+  {
    "customer": "RIB Software",
    "count": 3,
    "arr": 52000,
    "frs": [
+    {
+     "key": "FR-713",
+     "summary": "RIB Software",
+     "customer": "RIB Software",
+     "score": null,
+     "arr": 0
+    },
     {
      "key": "FR-750",
      "summary": "[RiB] - Remove Expected Time From GJ Chapters",
@@ -2229,13 +2243,6 @@
      "customer": "RIB Software",
      "score": 30,
      "arr": 52000
-    },
-    {
-     "key": "FR-713",
-     "summary": "RIB Software",
-     "customer": "RIB Software",
-     "score": null,
-     "arr": 0
     }
    ]
   },
@@ -2245,17 +2252,17 @@
    "arr": 29007,
    "frs": [
     {
-     "key": "FR-317",
-     "summary": "RBAC permission for assigned blueprints to stop snapshotting",
-     "customer": "HYPR Corp",
-     "score": 36,
-     "arr": 29007
-    },
-    {
      "key": "FR-195",
      "summary": "Global VPN Setting",
      "customer": "HYPR Corp",
      "score": 25,
+     "arr": 29007
+    },
+    {
+     "key": "FR-317",
+     "summary": "RBAC permission for assigned blueprints to stop snapshotting",
+     "customer": "HYPR Corp",
+     "score": 36,
      "arr": 29007
     },
     {
@@ -2329,17 +2336,17 @@
    "arr": 14627,
    "frs": [
     {
-     "key": "FR-600",
-     "summary": "Customize button in custom email for inviting students",
-     "customer": "ConEst Software",
-     "score": 31,
-     "arr": 14627
-    },
-    {
      "key": "FR-405",
      "summary": "Ability to view other instructor's VMs as thumbnail in the c",
      "customer": "ConEst Software",
      "score": 18,
+     "arr": 14627
+    },
+    {
+     "key": "FR-600",
+     "summary": "Customize button in custom email for inviting students",
+     "customer": "ConEst Software",
+     "score": 31,
      "arr": 14627
     },
     {
@@ -2388,6 +2395,27 @@
      "key": "FR-666",
      "summary": "Palo Alto Networks",
      "customer": "Palo Alto Networks",
+     "score": null,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "One Identity",
+   "count": 2,
+   "arr": 561600,
+   "frs": [
+    {
+     "key": "FR-563",
+     "summary": "Feature request (details needed)",
+     "customer": "One Identity",
+     "score": 60,
+     "arr": 561600
+    },
+    {
+     "key": "FR-765",
+     "summary": "One Identity",
+     "customer": "One Identity",
      "score": null,
      "arr": 0
     }
@@ -3115,6 +3143,174 @@
    ]
   },
   {
+   "customer": "BD Becton Dickinson (Parent)",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-320",
+     "summary": "Enable Cloud folders in all regions",
+     "customer": "BD Becton Dickinson (Parent)",
+     "score": 12,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "Genesys (Parent)",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-340",
+     "summary": "PII (Personally Identifiable Information) management",
+     "customer": "Genesys (Parent)",
+     "score": 14,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "Omnicell, Cotiviti, Infios, Procede",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-463",
+     "summary": "[Omnicell] [Cotiviti] [Infios] Productise Private APIs for V",
+     "customer": "Omnicell, Cotiviti, Infios, Procede",
+     "score": 14,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "Kaspersky, Exclusive Networks, CheckPoint, Infoblox, Edifecs",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-468",
+     "summary": "Increasing self service CPU from 4 to 8 or 16 - decision fol",
+     "customer": "Kaspersky, Exclusive Networks, CheckPoint, Infoblox, Edifecs",
+     "score": 18,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "Redseal",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-488",
+     "summary": "[Redseal] PIP for VILT",
+     "customer": "Redseal",
+     "score": 18,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "Systecon",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-495",
+     "summary": "[Systecon] Improvements to A/V Functionality",
+     "customer": "Systecon",
+     "score": 10,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "CloudShare (Internal)",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-567",
+     "summary": "Project-Level Permissions for Webhook Management",
+     "customer": "CloudShare (Internal)",
+     "score": 15,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "BD Becton Dickinson - MMS",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-626",
+     "summary": "BD Becton Dickinson - MMS",
+     "customer": "BD Becton Dickinson - MMS",
+     "score": null,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "FM Systems (acquired by Johnson Controls)",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-644",
+     "summary": "FM Systems (acquired by Johnson Controls)",
+     "customer": "FM Systems (acquired by Johnson Controls)",
+     "score": null,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "Graylog",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-648",
+     "summary": "Graylog",
+     "customer": "Graylog",
+     "score": null,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "Illumio",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-652",
+     "summary": "Illumio",
+     "customer": "Illumio",
+     "score": null,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "Matrixx Software (aquired by Amdocs)",
+   "count": 1,
+   "arr": 0,
+   "frs": [
+    {
+     "key": "FR-659",
+     "summary": "Matrixx Software (aquired by Amdocs)",
+     "customer": "Matrixx Software (aquired by Amdocs)",
+     "score": null,
+     "arr": 0
+    }
+   ]
+  },
+  {
    "customer": "RedSeal",
    "count": 1,
    "arr": 0,
@@ -3491,174 +3687,6 @@
      "arr": 0
     }
    ]
-  },
-  {
-   "customer": "Omnicell, Cotiviti, Infios, Procede",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-463",
-     "summary": "[Omnicell] [Cotiviti] [Infios] Productise Private APIs for V",
-     "customer": "Omnicell, Cotiviti, Infios, Procede",
-     "score": 14,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Kaspersky, Exclusive Networks, CheckPoint, Infoblox, Edifecs",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-468",
-     "summary": "Increasing self service CPU from 4 to 8 or 16 - decision fol",
-     "customer": "Kaspersky, Exclusive Networks, CheckPoint, Infoblox, Edifecs",
-     "score": 18,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Redseal",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-488",
-     "summary": "[Redseal] PIP for VILT",
-     "customer": "Redseal",
-     "score": 18,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Systecon",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-495",
-     "summary": "[Systecon] Improvements to A/V Functionality",
-     "customer": "Systecon",
-     "score": 10,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "CloudShare (Internal)",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-567",
-     "summary": "Project-Level Permissions for Webhook Management",
-     "customer": "CloudShare (Internal)",
-     "score": 15,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "BD Becton Dickinson - MMS",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-626",
-     "summary": "BD Becton Dickinson - MMS",
-     "customer": "BD Becton Dickinson - MMS",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "FM Systems (acquired by Johnson Controls)",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-644",
-     "summary": "FM Systems (acquired by Johnson Controls)",
-     "customer": "FM Systems (acquired by Johnson Controls)",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Graylog",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-648",
-     "summary": "Graylog",
-     "customer": "Graylog",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Illumio",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-652",
-     "summary": "Illumio",
-     "customer": "Illumio",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Matrixx Software (aquired by Amdocs)",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-659",
-     "summary": "Matrixx Software (aquired by Amdocs)",
-     "customer": "Matrixx Software (aquired by Amdocs)",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "BD Becton Dickinson (Parent)",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-320",
-     "summary": "Enable Cloud folders in all regions",
-     "customer": "BD Becton Dickinson (Parent)",
-     "score": 12,
-     "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Genesys (Parent)",
-   "count": 1,
-   "arr": 0,
-   "frs": [
-    {
-     "key": "FR-340",
-     "summary": "PII (Personally Identifiable Information) management",
-     "customer": "Genesys (Parent)",
-     "score": 14,
-     "arr": 0
-    }
-   ]
   }
  ],
  "dist": {
@@ -3673,8 +3701,8 @@
   ],
   "counts": [
    35,
-   34,
-   107,
+   35,
+   106,
    53,
    14,
    24,
@@ -3683,18 +3711,39 @@
   "frs": [
    [
     {
-     "key": "FR-724",
-     "summary": "Import VM - change the storage/transfer backend from Aspera ",
-     "customer": "No customer",
-     "score": 8,
+     "key": "FR-320",
+     "summary": "Enable Cloud folders in all regions",
+     "customer": "BD Becton Dickinson (Parent)",
+     "score": 12,
      "arr": 0
     },
     {
-     "key": "FR-726",
-     "summary": "EVOLVE MEP - CPU Clock Speed Request",
-     "customer": "No customer",
-     "score": 7,
+     "key": "FR-322",
+     "summary": "[Watchguard Technologies] Virtual TPM (vTPM) within VM",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 16,
+     "arr": 33286
+    },
+    {
+     "key": "FR-340",
+     "summary": "PII (Personally Identifiable Information) management",
+     "customer": "Genesys (Parent)",
+     "score": 14,
      "arr": 0
+    },
+    {
+     "key": "FR-348",
+     "summary": "Enable customers to \"Assign\" blueprints across projects in d",
+     "customer": "Check Point Software - TAC PS",
+     "score": 16,
+     "arr": 35880
+    },
+    {
+     "key": "FR-357",
+     "summary": "Shared environment communication",
+     "customer": "EVS Broadcast Equipment",
+     "score": 16,
+     "arr": 19200
     },
     {
      "key": "FR-365",
@@ -3893,83 +3942,69 @@
      "arr": 39857
     },
     {
-     "key": "FR-320",
-     "summary": "Enable Cloud folders in all regions",
-     "customer": "BD Becton Dickinson (Parent)",
-     "score": 12,
+     "key": "FR-724",
+     "summary": "Import VM - change the storage/transfer backend from Aspera ",
+     "customer": "No customer",
+     "score": 8,
      "arr": 0
     },
     {
-     "key": "FR-322",
-     "summary": "[Watchguard Technologies] Virtual TPM (vTPM) within VM",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 16,
-     "arr": 33286
-    },
-    {
-     "key": "FR-340",
-     "summary": "PII (Personally Identifiable Information) management",
-     "customer": "Genesys (Parent)",
-     "score": 14,
+     "key": "FR-726",
+     "summary": "EVOLVE MEP - CPU Clock Speed Request",
+     "customer": "No customer",
+     "score": 7,
      "arr": 0
-    },
-    {
-     "key": "FR-348",
-     "summary": "Enable customers to \"Assign\" blueprints across projects in d",
-     "customer": "Check Point Software - TAC PS",
-     "score": 16,
-     "arr": 35880
-    },
-    {
-     "key": "FR-357",
-     "summary": "Shared environment communication",
-     "customer": "EVS Broadcast Equipment",
-     "score": 16,
-     "arr": 19200
     }
    ],
    [
     {
-     "key": "FR-718",
-     "summary": "Time Based Controls",
-     "customer": "Ciena - Training",
-     "score": 28,
-     "arr": 125280
+     "key": "FR-184",
+     "summary": "Removing project member without deleting class",
+     "customer": "RSA Security (Parent)",
+     "score": 24,
+     "arr": 85680
     },
     {
-     "key": "FR-719",
-     "summary": "[Trimble] External Meeting Link Enhancement",
-     "customer": "No customer",
-     "score": 27,
-     "arr": 495000
-    },
-    {
-     "key": "FR-729",
-     "summary": "Multiple Guided Journeys",
-     "customer": "Watchguard Technologies, Inc.",
+     "key": "FR-194",
+     "summary": "Security: Native MFA for a \"a breaking-glass account\"",
+     "customer": "Darktrace",
      "score": 21,
-     "arr": 33286
+     "arr": 37068
     },
     {
-     "key": "FR-730",
-     "summary": "Add or Remove Guided Journeys once a class has commenced",
-     "customer": "Watchguard Technologies, Inc.",
+     "key": "FR-195",
+     "summary": "Global VPN Setting",
+     "customer": "HYPR Corp",
+     "score": 25,
+     "arr": 29007
+    },
+    {
+     "key": "FR-327",
+     "summary": "Want GPUs for their VMs",
+     "customer": "Revvity",
      "score": 28,
-     "arr": 33286
+     "arr": 32544
     },
     {
-     "key": "FR-748",
-     "summary": "Hiding \"OS credentials\"",
-     "customer": "Octave",
-     "score": 26,
-     "arr": 33228
+     "key": "FR-329",
+     "summary": "Provide licensing to AI models like we do with Microsoft pro",
+     "customer": "Georgia Tech",
+     "score": 28,
+     "arr": 20688
     },
     {
-     "key": "FR-755",
-     "summary": "Image hover behavior",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 21,
-     "arr": 33286
+     "key": "FR-353",
+     "summary": "High Priority - Improve the performance of copying snapshots",
+     "customer": "Wolters Kluwer",
+     "score": 22,
+     "arr": 25920
+    },
+    {
+     "key": "FR-354",
+     "summary": "Be able to update analytics on demand",
+     "customer": "MATRIXX Software (acquired by Amdocs)",
+     "score": 20,
+     "arr": 50400
     },
     {
      "key": "FR-363",
@@ -4119,132 +4154,286 @@
      "arr": 175560
     },
     {
-     "key": "FR-184",
-     "summary": "Removing project member without deleting class",
-     "customer": "RSA Security (Parent)",
-     "score": 24,
-     "arr": 85680
+     "key": "FR-718",
+     "summary": "Time Based Controls",
+     "customer": "Ciena - Training",
+     "score": 28,
+     "arr": 125280
     },
     {
-     "key": "FR-194",
-     "summary": "Security: Native MFA for a \"a breaking-glass account\"",
-     "customer": "Darktrace",
+     "key": "FR-719",
+     "summary": "[Trimble] External Meeting Link Enhancement",
+     "customer": "No customer",
+     "score": 27,
+     "arr": 495000
+    },
+    {
+     "key": "FR-729",
+     "summary": "Multiple Guided Journeys",
+     "customer": "Watchguard Technologies, Inc.",
      "score": 21,
-     "arr": 37068
+     "arr": 33286
     },
     {
-     "key": "FR-195",
-     "summary": "Global VPN Setting",
-     "customer": "HYPR Corp",
-     "score": 25,
-     "arr": 29007
-    },
-    {
-     "key": "FR-327",
-     "summary": "Want GPUs for their VMs",
-     "customer": "Revvity",
+     "key": "FR-730",
+     "summary": "Add or Remove Guided Journeys once a class has commenced",
+     "customer": "Watchguard Technologies, Inc.",
      "score": 28,
-     "arr": 32544
+     "arr": 33286
     },
     {
-     "key": "FR-329",
-     "summary": "Provide licensing to AI models like we do with Microsoft pro",
-     "customer": "Georgia Tech",
-     "score": 28,
-     "arr": 20688
+     "key": "FR-748",
+     "summary": "Hiding \"OS credentials\"",
+     "customer": "Octave",
+     "score": 26,
+     "arr": 33228
     },
     {
-     "key": "FR-353",
-     "summary": "High Priority - Improve the performance of copying snapshots",
-     "customer": "Wolters Kluwer",
-     "score": 22,
-     "arr": 25920
+     "key": "FR-755",
+     "summary": "Image hover behavior",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 21,
+     "arr": 33286
     },
     {
-     "key": "FR-354",
-     "summary": "Be able to update analytics on demand",
-     "customer": "MATRIXX Software (acquired by Amdocs)",
-     "score": 20,
-     "arr": 50400
+     "key": "FR-770",
+     "summary": "Get rid of end user profiles",
+     "customer": "SailPoint Technologies",
+     "score": 26,
+     "arr": 83424
     }
    ],
    [
     {
-     "key": "FR-717",
-     "summary": "[BeyondTrust] - Dynamic Region Assignment AWS",
-     "customer": "BeyondTrust",
-     "score": 37,
-     "arr": 175560
+     "key": "FR-161",
+     "summary": "Calendar Invites in Custom Email",
+     "customer": "Revalize",
+     "score": 31,
+     "arr": 15360
     },
     {
-     "key": "FR-720",
-     "summary": "Do not require all collaboration tools to be on for assistan",
-     "customer": "SAI360",
-     "score": 35,
-     "arr": 64440
+     "key": "FR-164",
+     "summary": "Set custom Email template to Default",
+     "customer": "Revalize",
+     "score": 31,
+     "arr": 15360
     },
     {
-     "key": "FR-727",
-     "summary": "Native integration with power automate",
-     "customer": "SAI360",
+     "key": "FR-175",
+     "summary": "Issues Customizing Invitation Email",
+     "customer": "Revalize",
+     "score": 34,
+     "arr": 15360
+    },
+    {
+     "key": "FR-183",
+     "summary": "Default to full Screen for VMs",
+     "customer": "Cyberhaven",
+     "score": 34,
+     "arr": 14820
+    },
+    {
+     "key": "FR-185",
+     "summary": "Extended Early Access Time",
+     "customer": "Cyberhaven",
      "score": 36,
-     "arr": 64440
+     "arr": 14820
     },
     {
-     "key": "FR-731",
-     "summary": "Hide/Show individual Chapters and Sections - Guided Journey",
-     "customer": "Watchguard Technologies, Inc.",
-     "score": 33,
-     "arr": 33286
+     "key": "FR-189",
+     "summary": "API Enhancement: Swagger and better documentation",
+     "customer": "NEXTGEN Distribution (Acquired by Exclusive Networks)",
+     "score": 38,
+     "arr": 47392
     },
     {
-     "key": "FR-735",
-     "summary": "Connect hardware to CS via USB",
+     "key": "FR-192",
+     "summary": "Project/Blueprint Level Custom Email Invites",
+     "customer": "Cyberhaven",
+     "score": 34,
+     "arr": 14820
+    },
+    {
+     "key": "FR-219",
+     "summary": "Guided Journey Export",
+     "customer": "LaunchLife International",
+     "score": 31,
+     "arr": 125000
+    },
+    {
+     "key": "FR-222",
+     "summary": "Accessibility Zoom in function",
+     "customer": "City & Guilds",
+     "score": 34,
+     "arr": 43932
+    },
+    {
+     "key": "FR-308",
+     "summary": "RBAC permission for assigned blueprints to stop snapshotting",
+     "customer": "Exclusive Networks - France",
+     "score": 36,
+     "arr": 565500
+    },
+    {
+     "key": "FR-311",
+     "summary": "AV session recording",
      "customer": "Thales",
-     "score": 37,
+     "score": 31,
      "arr": 83067
     },
     {
-     "key": "FR-746",
-     "summary": "Native Collapsable Sections - GJ",
-     "customer": "Omnicell",
-     "score": 35,
-     "arr": 335491
+     "key": "FR-312",
+     "summary": "Adding users to projects",
+     "customer": "Rapid7 - SE",
+     "score": 33,
+     "arr": 63168
     },
     {
-     "key": "FR-747",
-     "summary": "Progress Indicator for Suspended Environments",
-     "customer": "Zscaler",
+     "key": "FR-313",
+     "summary": "API's for user management",
+     "customer": "Rapid7 - SE",
+     "score": 33,
+     "arr": 63168
+    },
+    {
+     "key": "FR-317",
+     "summary": "RBAC permission for assigned blueprints to stop snapshotting",
+     "customer": "HYPR Corp",
      "score": 36,
-     "arr": 900000
+     "arr": 29007
     },
     {
-     "key": "FR-750",
-     "summary": "[RiB] - Remove Expected Time From GJ Chapters",
-     "customer": "RIB Software",
-     "score": 32,
-     "arr": 52000
+     "key": "FR-323",
+     "summary": "Duplicate blueprint(s) from bp list without opening environm",
+     "customer": "Infios (Koerber Supply Chain)",
+     "score": 38,
+     "arr": 183600
     },
     {
-     "key": "FR-751",
-     "summary": "[RiB] - Remove Chapter Numbers From Guided Journey",
-     "customer": "RIB Software",
+     "key": "FR-324",
+     "summary": "Ability to snapshot and provision an env with a VM powered o",
+     "customer": "Nozomi Networks",
+     "score": 31,
+     "arr": 72900
+    },
+    {
+     "key": "FR-325",
+     "summary": "Standbys for AWS",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 31,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-330",
+     "summary": "Webhook- env ready",
+     "customer": "AlgoSec - Training",
+     "score": 31,
+     "arr": 220320
+    },
+    {
+     "key": "FR-332",
+     "summary": "Export In Class Analytics",
+     "customer": "DigiCert",
      "score": 30,
-     "arr": 52000
+     "arr": 95171
     },
     {
-     "key": "FR-764",
-     "summary": "One Identity - Protecting BP snapshot ",
-     "customer": "One Identity",
-     "score": 35,
-     "arr": 0
+     "key": "FR-333",
+     "summary": "Increase Number of Networks in an Environment",
+     "customer": "Exclusive Networks - France",
+     "score": 33,
+     "arr": 565500
     },
     {
-     "key": "FR-766",
-     "summary": "[ExtraHop] CloudShare → CTFd auto-login broker",
-     "customer": "ExtraHop",
-     "score": 37,
-     "arr": 64260
+     "key": "FR-335",
+     "summary": "Better blueprint/project management",
+     "customer": "DigiCert",
+     "score": 31,
+     "arr": 95171
+    },
+    {
+     "key": "FR-336",
+     "summary": "Ability to snapshot and provision an env with a VM powered o",
+     "customer": "Kaspersky - Support Team",
+     "score": 31,
+     "arr": 56517
+    },
+    {
+     "key": "FR-338",
+     "summary": "Ability to snapshot and provision an env with a VM powered o",
+     "customer": "Check Point Software - TAC PS",
+     "score": 31,
+     "arr": 35880
+    },
+    {
+     "key": "FR-339",
+     "summary": "Ability to snapshot and provision an env with a VM powered o",
+     "customer": "Exclusive Networks - France",
+     "score": 31,
+     "arr": 565500
+    },
+    {
+     "key": "FR-341",
+     "summary": "Dashboard/reports: Better dashboards showing project member ",
+     "customer": "Exclusive Networks - France",
+     "score": 31,
+     "arr": 565500
+    },
+    {
+     "key": "FR-342",
+     "summary": "Dashboard/reports: Better dashboards showing project member ",
+     "customer": "Kaspersky Combined",
+     "score": 34,
+     "arr": 650000
+    },
+    {
+     "key": "FR-344",
+     "summary": "Emoji Based Feadback",
+     "customer": "Ciena - Training",
+     "score": 31,
+     "arr": 125280
+    },
+    {
+     "key": "FR-345",
+     "summary": "Customer facing Logs and audit trail",
+     "customer": "City & Guilds",
+     "score": 31,
+     "arr": 42624
+    },
+    {
+     "key": "FR-346",
+     "summary": "Enable customers to \"Assign\" blueprints across projects in d",
+     "customer": "Check Point Software - Architects (Combined)",
+     "score": 31,
+     "arr": 133152
+    },
+    {
+     "key": "FR-347",
+     "summary": "Enable customers to \"Assign\" blueprints across projects in d",
+     "customer": "Kaspersky Combined",
+     "score": 31,
+     "arr": 650000
+    },
+    {
+     "key": "FR-356",
+     "summary": "AWS Improvements - PEM file and State file access",
+     "customer": "Tyler Technologies",
+     "score": 31,
+     "arr": 321480
+    },
+    {
+     "key": "FR-358",
+     "summary": "Networking: improve ability to handle more segmented network",
+     "customer": "Exclusive Networks - France",
+     "score": 33,
+     "arr": 565500
+    },
+    {
+     "key": "FR-361",
+     "summary": "Networking: improve ability to handle more segmented network",
+     "customer": "AlgoSec - Training",
+     "score": 33,
+     "arr": 220320
     },
     {
      "key": "FR-362",
@@ -4688,427 +4877,77 @@
      "arr": 175560
     },
     {
-     "key": "FR-161",
-     "summary": "Calendar Invites in Custom Email",
-     "customer": "Revalize",
-     "score": 31,
-     "arr": 15360
+     "key": "FR-717",
+     "summary": "[BeyondTrust] - Dynamic Region Assignment AWS",
+     "customer": "BeyondTrust",
+     "score": 37,
+     "arr": 175560
     },
     {
-     "key": "FR-164",
-     "summary": "Set custom Email template to Default",
-     "customer": "Revalize",
-     "score": 31,
-     "arr": 15360
+     "key": "FR-720",
+     "summary": "Do not require all collaboration tools to be on for assistan",
+     "customer": "SAI360",
+     "score": 35,
+     "arr": 64440
     },
     {
-     "key": "FR-175",
-     "summary": "Issues Customizing Invitation Email",
-     "customer": "Revalize",
-     "score": 34,
-     "arr": 15360
-    },
-    {
-     "key": "FR-183",
-     "summary": "Default to full Screen for VMs",
-     "customer": "Cyberhaven",
-     "score": 34,
-     "arr": 14820
-    },
-    {
-     "key": "FR-185",
-     "summary": "Extended Early Access Time",
-     "customer": "Cyberhaven",
+     "key": "FR-727",
+     "summary": "Native integration with power automate",
+     "customer": "SAI360",
      "score": 36,
-     "arr": 14820
+     "arr": 64440
     },
     {
-     "key": "FR-189",
-     "summary": "API Enhancement: Swagger and better documentation",
-     "customer": "NEXTGEN Distribution (Acquired by Exclusive Networks)",
-     "score": 38,
-     "arr": 47392
+     "key": "FR-731",
+     "summary": "Hide/Show individual Chapters and Sections - Guided Journey",
+     "customer": "Watchguard Technologies, Inc.",
+     "score": 33,
+     "arr": 33286
     },
     {
-     "key": "FR-192",
-     "summary": "Project/Blueprint Level Custom Email Invites",
-     "customer": "Cyberhaven",
-     "score": 34,
-     "arr": 14820
-    },
-    {
-     "key": "FR-219",
-     "summary": "Guided Journey Export",
-     "customer": "LaunchLife International",
-     "score": 31,
-     "arr": 125000
-    },
-    {
-     "key": "FR-222",
-     "summary": "Accessibility Zoom in function",
-     "customer": "City & Guilds",
-     "score": 34,
-     "arr": 43932
-    },
-    {
-     "key": "FR-308",
-     "summary": "RBAC permission for assigned blueprints to stop snapshotting",
-     "customer": "Exclusive Networks - France",
-     "score": 36,
-     "arr": 565500
-    },
-    {
-     "key": "FR-311",
-     "summary": "AV session recording",
+     "key": "FR-735",
+     "summary": "Connect hardware to CS via USB",
      "customer": "Thales",
-     "score": 31,
+     "score": 37,
      "arr": 83067
     },
     {
-     "key": "FR-312",
-     "summary": "Adding users to projects",
-     "customer": "Rapid7 - SE",
-     "score": 33,
-     "arr": 63168
+     "key": "FR-746",
+     "summary": "Native Collapsable Sections - GJ",
+     "customer": "Omnicell",
+     "score": 35,
+     "arr": 335491
     },
     {
-     "key": "FR-313",
-     "summary": "API's for user management",
-     "customer": "Rapid7 - SE",
-     "score": 33,
-     "arr": 63168
-    },
-    {
-     "key": "FR-317",
-     "summary": "RBAC permission for assigned blueprints to stop snapshotting",
-     "customer": "HYPR Corp",
-     "score": 36,
-     "arr": 29007
-    },
-    {
-     "key": "FR-323",
-     "summary": "Duplicate blueprint(s) from bp list without opening environm",
-     "customer": "Infios (Koerber Supply Chain)",
-     "score": 38,
-     "arr": 183600
-    },
-    {
-     "key": "FR-324",
-     "summary": "Ability to snapshot and provision an env with a VM powered o",
-     "customer": "Nozomi Networks",
-     "score": 31,
-     "arr": 72900
-    },
-    {
-     "key": "FR-325",
-     "summary": "Standbys for AWS",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 31,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-330",
-     "summary": "Webhook- env ready",
-     "customer": "AlgoSec - Training",
-     "score": 31,
-     "arr": 220320
-    },
-    {
-     "key": "FR-332",
-     "summary": "Export In Class Analytics",
-     "customer": "DigiCert",
-     "score": 30,
-     "arr": 95171
-    },
-    {
-     "key": "FR-333",
-     "summary": "Increase Number of Networks in an Environment",
-     "customer": "Exclusive Networks - France",
-     "score": 33,
-     "arr": 565500
-    },
-    {
-     "key": "FR-335",
-     "summary": "Better blueprint/project management",
-     "customer": "DigiCert",
-     "score": 31,
-     "arr": 95171
-    },
-    {
-     "key": "FR-336",
-     "summary": "Ability to snapshot and provision an env with a VM powered o",
-     "customer": "Kaspersky - Support Team",
-     "score": 31,
-     "arr": 56517
-    },
-    {
-     "key": "FR-338",
-     "summary": "Ability to snapshot and provision an env with a VM powered o",
-     "customer": "Check Point Software - TAC PS",
-     "score": 31,
-     "arr": 35880
-    },
-    {
-     "key": "FR-339",
-     "summary": "Ability to snapshot and provision an env with a VM powered o",
-     "customer": "Exclusive Networks - France",
-     "score": 31,
-     "arr": 565500
-    },
-    {
-     "key": "FR-341",
-     "summary": "Dashboard/reports: Better dashboards showing project member ",
-     "customer": "Exclusive Networks - France",
-     "score": 31,
-     "arr": 565500
-    },
-    {
-     "key": "FR-342",
-     "summary": "Dashboard/reports: Better dashboards showing project member ",
-     "customer": "Kaspersky Combined",
-     "score": 34,
-     "arr": 650000
-    },
-    {
-     "key": "FR-344",
-     "summary": "Emoji Based Feadback",
-     "customer": "Ciena - Training",
-     "score": 31,
-     "arr": 125280
-    },
-    {
-     "key": "FR-345",
-     "summary": "Customer facing Logs and audit trail",
-     "customer": "City & Guilds",
-     "score": 31,
-     "arr": 42624
-    },
-    {
-     "key": "FR-346",
-     "summary": "Enable customers to \"Assign\" blueprints across projects in d",
-     "customer": "Check Point Software - Architects (Combined)",
-     "score": 31,
-     "arr": 133152
-    },
-    {
-     "key": "FR-347",
-     "summary": "Enable customers to \"Assign\" blueprints across projects in d",
-     "customer": "Kaspersky Combined",
-     "score": 31,
-     "arr": 650000
-    },
-    {
-     "key": "FR-356",
-     "summary": "AWS Improvements - PEM file and State file access",
-     "customer": "Tyler Technologies",
-     "score": 31,
-     "arr": 321480
-    },
-    {
-     "key": "FR-358",
-     "summary": "Networking: improve ability to handle more segmented network",
-     "customer": "Exclusive Networks - France",
-     "score": 33,
-     "arr": 565500
-    },
-    {
-     "key": "FR-361",
-     "summary": "Networking: improve ability to handle more segmented network",
-     "customer": "AlgoSec - Training",
-     "score": 33,
-     "arr": 220320
-    }
-   ],
-   [
-    {
-     "key": "FR-733",
-     "summary": "Manage brand settings in a single place (logo + colors)",
-     "customer": "Exclusive Networks - France",
-     "score": 44,
-     "arr": 565500
-    },
-    {
-     "key": "FR-734",
-     "summary": "Granular permissions configuration",
-     "customer": "Exclusive Networks - France",
-     "score": 44,
-     "arr": 565500
-    },
-    {
-     "key": "FR-367",
-     "summary": "Allow API Get Requests",
-     "customer": "Netwrix Corporation",
-     "score": 41,
-     "arr": 199480
-    },
-    {
-     "key": "FR-370",
-     "summary": "Ability to set multiple nic from same network without suppor",
-     "customer": "Infoblox",
-     "score": 46,
-     "arr": 600000
-    },
-    {
-     "key": "FR-413",
-     "summary": "Limit Active Environments per End User Within a Project",
-     "customer": "Infoblox",
-     "score": 48,
-     "arr": 600000
-    },
-    {
-     "key": "FR-428",
-     "summary": "Multiple Azure tenants",
-     "customer": "Infoblox",
-     "score": 41,
-     "arr": 600000
-    },
-    {
-     "key": "FR-440",
-     "summary": "Customer-Accessible Platform and Provisioning Logs (Real-Tim",
-     "customer": "Infoblox",
-     "score": 42,
-     "arr": 600000
-    },
-    {
-     "key": "FR-441",
-     "summary": "Project-Level Permissions for Webhook Management",
-     "customer": "Infoblox",
-     "score": 44,
-     "arr": 600000
-    },
-    {
-     "key": "FR-444",
-     "summary": "Allow Configuring 8 CPU Cores for VMs from the UI",
-     "customer": "Infoblox",
-     "score": 42,
-     "arr": 600000
-    },
-    {
-     "key": "FR-456",
-     "summary": "Allow Terraform scripts to use variables based on CloudShare",
-     "customer": "Infoblox",
-     "score": 42,
-     "arr": 600000
-    },
-    {
-     "key": "FR-466",
-     "summary": "[FR] Snapshot with Shutdown/Powered Off VMs",
-     "customer": "Exclusive Networks",
-     "score": 45,
-     "arr": 47392
-    },
-    {
-     "key": "FR-473",
-     "summary": "Learning Tree - Cloud Folders to multi-region",
-     "customer": "Learning Tree International",
-     "score": 44,
-     "arr": 250000
-    },
-    {
-     "key": "FR-480",
-     "summary": "[Nozomi] Enable sharing a web access links for a VM even whe",
-     "customer": "Nozomi",
-     "score": 48,
-     "arr": 72900
-    },
-    {
-     "key": "FR-483",
-     "summary": "[Ping Identity] Improving AI Checks",
-     "customer": "Ping Identity",
-     "score": 48,
-     "arr": 275000
-    },
-    {
-     "key": "FR-490",
-     "summary": "[CRWD] Reduce AWS Account Onboarding Friction",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 42,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-496",
-     "summary": "[Trimble] Saving Class Appearance Customizations to a snapsh",
-     "customer": "Trimble",
-     "score": 48,
-     "arr": 495000
-    },
-    {
-     "key": "FR-498",
-     "summary": "[Tyler Tech] [Guided Journeys] - Links in Guided Journey(s) ",
-     "customer": "Tyler Technologies",
-     "score": 40,
-     "arr": 321480
-    },
-    {
-     "key": "FR-502",
-     "summary": "[Trimble] 1:1 Audio Functionality",
-     "customer": "Trimble",
-     "score": 43,
-     "arr": 495000
-    },
-    {
-     "key": "FR-509",
-     "summary": "[SailPoint] Client would like IP ranges",
-     "customer": "SailPoint",
-     "score": 48,
-     "arr": 83424
-    },
-    {
-     "key": "FR-511",
-     "summary": "[Trimble] Conditional Formatting in the Viewer",
-     "customer": "Trimble",
-     "score": 48,
-     "arr": 495000
-    },
-    {
-     "key": "FR-523",
-     "summary": "[Exclusive Networks] API to query our data ",
-     "customer": "Exclusive Networks",
-     "score": 41,
-     "arr": 47392
-    },
-    {
-     "key": "FR-532",
-     "summary": "Accelerate Migration - Gap from Classic",
-     "customer": "Check Point Software - Combined",
-     "score": 48,
-     "arr": 490000
-    },
-    {
-     "key": "FR-553",
-     "summary": "Can the MAC address type be static by default?",
-     "customer": "Exclusive Networks",
-     "score": 48,
-     "arr": 47392
-    },
-    {
-     "key": "FR-556",
-     "summary": "Ability to manage Guided Journey repo and tasks via API",
-     "customer": "Learning Tree International",
-     "score": 41,
-     "arr": 250000
-    },
-    {
-     "key": "FR-584",
-     "summary": "CloudShare Filters in the Experience View",
+     "key": "FR-747",
+     "summary": "Progress Indicator for Suspended Environments",
      "customer": "Zscaler",
-     "score": 47,
+     "score": 36,
      "arr": 900000
     },
     {
-     "key": "FR-599",
-     "summary": "[CRWD] SIEM integration spike – HEC-based audit/security log",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 48,
-     "arr": 1321652
+     "key": "FR-750",
+     "summary": "[RiB] - Remove Expected Time From GJ Chapters",
+     "customer": "RIB Software",
+     "score": 32,
+     "arr": 52000
     },
     {
-     "key": "FR-601",
-     "summary": "[CRWD] Mask API token in user profile; reveal only via rotat",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 47,
-     "arr": 1321652
+     "key": "FR-751",
+     "summary": "[RiB] - Remove Chapter Numbers From Guided Journey",
+     "customer": "RIB Software",
+     "score": 30,
+     "arr": 52000
     },
+    {
+     "key": "FR-766",
+     "summary": "[ExtraHop] CloudShare → CTFd auto-login broker",
+     "customer": "ExtraHop",
+     "score": 37,
+     "arr": 64260
+    }
+   ],
+   [
     {
      "key": "FR-162",
      "summary": "Mobile companion app",
@@ -5290,51 +5129,198 @@
      "customer": "Exclusive Networks - France",
      "score": 48,
      "arr": 565500
-    }
-   ],
-   [
-    {
-     "key": "FR-758",
-     "summary": "GPUs for their CloudShare privte VMs",
-     "customer": "Exclusive Networks - France",
-     "score": 51,
-     "arr": 565500
     },
     {
-     "key": "FR-459",
-     "summary": "[Trimble] Improvments to Guided Journey Imports",
+     "key": "FR-367",
+     "summary": "Allow API Get Requests",
+     "customer": "Netwrix Corporation",
+     "score": 41,
+     "arr": 199480
+    },
+    {
+     "key": "FR-370",
+     "summary": "Ability to set multiple nic from same network without suppor",
+     "customer": "Infoblox",
+     "score": 46,
+     "arr": 600000
+    },
+    {
+     "key": "FR-413",
+     "summary": "Limit Active Environments per End User Within a Project",
+     "customer": "Infoblox",
+     "score": 48,
+     "arr": 600000
+    },
+    {
+     "key": "FR-428",
+     "summary": "Multiple Azure tenants",
+     "customer": "Infoblox",
+     "score": 41,
+     "arr": 600000
+    },
+    {
+     "key": "FR-440",
+     "summary": "Customer-Accessible Platform and Provisioning Logs (Real-Tim",
+     "customer": "Infoblox",
+     "score": 42,
+     "arr": 600000
+    },
+    {
+     "key": "FR-441",
+     "summary": "Project-Level Permissions for Webhook Management",
+     "customer": "Infoblox",
+     "score": 44,
+     "arr": 600000
+    },
+    {
+     "key": "FR-444",
+     "summary": "Allow Configuring 8 CPU Cores for VMs from the UI",
+     "customer": "Infoblox",
+     "score": 42,
+     "arr": 600000
+    },
+    {
+     "key": "FR-456",
+     "summary": "Allow Terraform scripts to use variables based on CloudShare",
+     "customer": "Infoblox",
+     "score": 42,
+     "arr": 600000
+    },
+    {
+     "key": "FR-466",
+     "summary": "[FR] Snapshot with Shutdown/Powered Off VMs",
+     "customer": "Exclusive Networks",
+     "score": 45,
+     "arr": 47392
+    },
+    {
+     "key": "FR-473",
+     "summary": "Learning Tree - Cloud Folders to multi-region",
+     "customer": "Learning Tree International",
+     "score": 44,
+     "arr": 250000
+    },
+    {
+     "key": "FR-480",
+     "summary": "[Nozomi] Enable sharing a web access links for a VM even whe",
+     "customer": "Nozomi",
+     "score": 48,
+     "arr": 72900
+    },
+    {
+     "key": "FR-483",
+     "summary": "[Ping Identity] Improving AI Checks",
+     "customer": "Ping Identity",
+     "score": 48,
+     "arr": 275000
+    },
+    {
+     "key": "FR-490",
+     "summary": "[CRWD] Reduce AWS Account Onboarding Friction",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 42,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-496",
+     "summary": "[Trimble] Saving Class Appearance Customizations to a snapsh",
      "customer": "Trimble",
-     "score": 54,
+     "score": 48,
      "arr": 495000
     },
     {
-     "key": "FR-469",
-     "summary": "[Cyberhaven] Improving External ID Advanced Field",
-     "customer": "Cyberhaven",
-     "score": 57,
-     "arr": 14820
+     "key": "FR-498",
+     "summary": "[Tyler Tech] [Guided Journeys] - Links in Guided Journey(s) ",
+     "customer": "Tyler Technologies",
+     "score": 40,
+     "arr": 321480
     },
     {
-     "key": "FR-470",
-     "summary": "[Deltek] Enable customers to \"Assign\" blueprints across proj",
-     "customer": "Deltek",
-     "score": 53,
-     "arr": 90720
+     "key": "FR-502",
+     "summary": "[Trimble] 1:1 Audio Functionality",
+     "customer": "Trimble",
+     "score": 43,
+     "arr": 495000
     },
     {
-     "key": "FR-471",
-     "summary": "[HID Global] create banner, accept terms page prior to enter",
-     "customer": "HID Global",
-     "score": 57,
-     "arr": 19200
+     "key": "FR-509",
+     "summary": "[SailPoint] Client would like IP ranges",
+     "customer": "SailPoint",
+     "score": 48,
+     "arr": 83424
     },
     {
-     "key": "FR-484",
-     "summary": "Move Blueprints between subscriptions",
-     "customer": "Kaspersky / Exclusive",
-     "score": 53,
-     "arr": 650000
+     "key": "FR-511",
+     "summary": "[Trimble] Conditional Formatting in the Viewer",
+     "customer": "Trimble",
+     "score": 48,
+     "arr": 495000
     },
+    {
+     "key": "FR-523",
+     "summary": "[Exclusive Networks] API to query our data ",
+     "customer": "Exclusive Networks",
+     "score": 41,
+     "arr": 47392
+    },
+    {
+     "key": "FR-532",
+     "summary": "Accelerate Migration - Gap from Classic",
+     "customer": "Check Point Software - Combined",
+     "score": 48,
+     "arr": 490000
+    },
+    {
+     "key": "FR-553",
+     "summary": "Can the MAC address type be static by default?",
+     "customer": "Exclusive Networks",
+     "score": 48,
+     "arr": 47392
+    },
+    {
+     "key": "FR-556",
+     "summary": "Ability to manage Guided Journey repo and tasks via API",
+     "customer": "Learning Tree International",
+     "score": 41,
+     "arr": 250000
+    },
+    {
+     "key": "FR-584",
+     "summary": "CloudShare Filters in the Experience View",
+     "customer": "Zscaler",
+     "score": 47,
+     "arr": 900000
+    },
+    {
+     "key": "FR-599",
+     "summary": "[CRWD] SIEM integration spike – HEC-based audit/security log",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 48,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-601",
+     "summary": "[CRWD] Mask API token in user profile; reveal only via rotat",
+     "customer": "Crowdstrike - Marketing AWS",
+     "score": 47,
+     "arr": 1321652
+    },
+    {
+     "key": "FR-733",
+     "summary": "Manage brand settings in a single place (logo + colors)",
+     "customer": "Exclusive Networks - France",
+     "score": 44,
+     "arr": 565500
+    },
+    {
+     "key": "FR-734",
+     "summary": "Granular permissions configuration",
+     "customer": "Exclusive Networks - France",
+     "score": 44,
+     "arr": 565500
+    }
+   ],
+   [
     {
      "key": "FR-169",
      "summary": "Analytic dash/report: Show who started an env between date a",
@@ -5390,65 +5376,51 @@
      "customer": "Kaspersky Combined",
      "score": 51,
      "arr": 650000
+    },
+    {
+     "key": "FR-459",
+     "summary": "[Trimble] Improvments to Guided Journey Imports",
+     "customer": "Trimble",
+     "score": 54,
+     "arr": 495000
+    },
+    {
+     "key": "FR-469",
+     "summary": "[Cyberhaven] Improving External ID Advanced Field",
+     "customer": "Cyberhaven",
+     "score": 57,
+     "arr": 14820
+    },
+    {
+     "key": "FR-470",
+     "summary": "[Deltek] Enable customers to \"Assign\" blueprints across proj",
+     "customer": "Deltek",
+     "score": 53,
+     "arr": 90720
+    },
+    {
+     "key": "FR-471",
+     "summary": "[HID Global] create banner, accept terms page prior to enter",
+     "customer": "HID Global",
+     "score": 57,
+     "arr": 19200
+    },
+    {
+     "key": "FR-484",
+     "summary": "Move Blueprints between subscriptions",
+     "customer": "Kaspersky / Exclusive",
+     "score": 53,
+     "arr": 650000
+    },
+    {
+     "key": "FR-758",
+     "summary": "GPUs for their CloudShare privte VMs",
+     "customer": "Exclusive Networks - France",
+     "score": 51,
+     "arr": 565500
     }
    ],
    [
-    {
-     "key": "FR-482",
-     "summary": "[Perforce] Self Service VM Icon Change",
-     "customer": "Perforce",
-     "score": 66,
-     "arr": 411312
-    },
-    {
-     "key": "FR-485",
-     "summary": "[Perforce] LTI Information API Request",
-     "customer": "Perforce",
-     "score": 64,
-     "arr": 411312
-    },
-    {
-     "key": "FR-501",
-     "summary": "[Trimble] Adding Articulate WebFile to Guided Journeys",
-     "customer": "Trimble",
-     "score": 64,
-     "arr": 495000
-    },
-    {
-     "key": "FR-503",
-     "summary": "[Trimble] Easier way to mute using Chime",
-     "customer": "Trimble",
-     "score": 64,
-     "arr": 495000
-    },
-    {
-     "key": "FR-504",
-     "summary": "[Trimble] Environment Deletion Email Enhancement",
-     "customer": "Trimble",
-     "score": 61,
-     "arr": 495000
-    },
-    {
-     "key": "FR-513",
-     "summary": "[Tyler Tech] - ability for Team Managers to upload files to ",
-     "customer": "Tyler Technologies",
-     "score": 64,
-     "arr": 321476
-    },
-    {
-     "key": "FR-563",
-     "summary": "Feature request (details needed)",
-     "customer": "One Identity",
-     "score": 60,
-     "arr": 561600
-    },
-    {
-     "key": "FR-566",
-     "summary": "Customize environment deletion reminder email",
-     "customer": "Zscaler",
-     "score": 61,
-     "arr": 900000
-    },
     {
      "key": "FR-165",
      "summary": "Clear Class Chat",
@@ -5560,9 +5532,100 @@
      "customer": "Syniti",
      "score": 62,
      "arr": 285294
+    },
+    {
+     "key": "FR-482",
+     "summary": "[Perforce] Self Service VM Icon Change",
+     "customer": "Perforce",
+     "score": 66,
+     "arr": 411312
+    },
+    {
+     "key": "FR-485",
+     "summary": "[Perforce] LTI Information API Request",
+     "customer": "Perforce",
+     "score": 64,
+     "arr": 411312
+    },
+    {
+     "key": "FR-501",
+     "summary": "[Trimble] Adding Articulate WebFile to Guided Journeys",
+     "customer": "Trimble",
+     "score": 64,
+     "arr": 495000
+    },
+    {
+     "key": "FR-503",
+     "summary": "[Trimble] Easier way to mute using Chime",
+     "customer": "Trimble",
+     "score": 64,
+     "arr": 495000
+    },
+    {
+     "key": "FR-504",
+     "summary": "[Trimble] Environment Deletion Email Enhancement",
+     "customer": "Trimble",
+     "score": 61,
+     "arr": 495000
+    },
+    {
+     "key": "FR-513",
+     "summary": "[Tyler Tech] - ability for Team Managers to upload files to ",
+     "customer": "Tyler Technologies",
+     "score": 64,
+     "arr": 321476
+    },
+    {
+     "key": "FR-563",
+     "summary": "Feature request (details needed)",
+     "customer": "One Identity",
+     "score": 60,
+     "arr": 561600
+    },
+    {
+     "key": "FR-566",
+     "summary": "Customize environment deletion reminder email",
+     "customer": "Zscaler",
+     "score": 61,
+     "arr": 900000
     }
    ],
    [
+    {
+     "key": "FR-171",
+     "summary": "Ability to specify the image size in a markdown file",
+     "customer": "Tyler Technologies",
+     "score": 74,
+     "arr": 321480
+    },
+    {
+     "key": "FR-193",
+     "summary": "Disabling/customizing Email Reminders",
+     "customer": "Perforce Software",
+     "score": 74,
+     "arr": 411312
+    },
+    {
+     "key": "FR-202",
+     "summary": "Azure Subscription-Level Isolation per Student/Environment",
+     "customer": "Infoblox",
+     "score": 71,
+     "arr": 600000
+    },
+    {
+     "key": "FR-209",
+     "summary": "Certifications Policies: provide an option to archive the en",
+     "customer": "Genesys",
+     "score": 74,
+     "arr": 470007
+    },
+    {
+     "key": "FR-216",
+     "summary": "Allow End-User Invitations from Non-Default Blueprint Snapsh",
+     "customer": "Check Point Software - Combined",
+     "score": 74,
+     "arr": 490000
+    },
     {
      "key": "FR-481",
      "summary": "[Perforce] Viewer Customization APIs",
@@ -5604,41 +5667,6 @@
      "customer": "Trimble",
      "score": 73,
      "arr": 495000
-    },
-    {
-     "key": "FR-171",
-     "summary": "Ability to specify the image size in a markdown file",
-     "customer": "Tyler Technologies",
-     "score": 74,
-     "arr": 321480
-    },
-    {
-     "key": "FR-193",
-     "summary": "Disabling/customizing Email Reminders",
-     "customer": "Perforce Software",
-     "score": 74,
-     "arr": 411312
-    },
-    {
-     "key": "FR-202",
-     "summary": "Azure Subscription-Level Isolation per Student/Environment",
-     "customer": "Infoblox",
-     "score": 71,
-     "arr": 600000
-    },
-    {
-     "key": "FR-209",
-     "summary": "Certifications Policies: provide an option to archive the en",
-     "customer": "Genesys",
-     "score": 74,
-     "arr": 470007
-    },
-    {
-     "key": "FR-216",
-     "summary": "Allow End-User Invitations from Non-Default Blueprint Snapsh",
-     "customer": "Check Point Software - Combined",
-     "score": 74,
-     "arr": 490000
     }
    ]
   ]
@@ -5650,7 +5678,7 @@
   },
   {
    "label": "None",
-   "count": 116
+   "count": 120
   },
   {
    "label": "AI & Automation",
@@ -5672,11 +5700,11 @@
   },
   {
    "label": "180–364",
-   "count": 40
+   "count": 49
   },
   {
    "label": "365–499",
-   "count": 34
+   "count": 26
   },
   {
    "label": "500+",
@@ -5684,7 +5712,7 @@
   },
   {
    "label": "No date",
-   "count": 140
+   "count": 143
   }
  ],
  "new_frs": [
@@ -5698,6 +5726,51 @@
    "created": "2026-12-01"
   },
   {
+   "key": "FR-767",
+   "summary": "[CRWD] API keys Phase 1: update the public API v3 credentials document",
+   "customer": "No customer",
+   "arr": 0,
+   "align": "None",
+   "score": null,
+   "created": "2026-12-01"
+  },
+  {
+   "key": "FR-768",
+   "summary": "[CRWD] API keys: API v4 endpoints to list, read and revoke the caller'",
+   "customer": "No customer",
+   "arr": 0,
+   "align": "None",
+   "score": null,
+   "created": "2026-12-01"
+  },
+  {
+   "key": "FR-769",
+   "summary": "[CRWD] API keys: API tests for the v4 API key endpoints — TestAutomati",
+   "customer": "No customer",
+   "arr": 0,
+   "align": "None",
+   "score": null,
+   "created": "2026-12-01"
+  },
+  {
+   "key": "FR-770",
+   "summary": "Get rid of end user profiles",
+   "customer": "SailPoint Technologies",
+   "arr": 83424,
+   "align": "Enterprise Readiness",
+   "score": 26,
+   "created": "2026-12-01"
+  },
+  {
+   "key": "FR-771",
+   "summary": "[CRWD] API keys: EmailSender template for the API key expiry warning e",
+   "customer": "No customer",
+   "arr": 0,
+   "align": "None",
+   "score": null,
+   "created": "2026-12-01"
+  },
+  {
    "key": "FR-765",
    "summary": "One Identity",
    "customer": "One Identity",
@@ -5705,54 +5778,19 @@
    "align": "None",
    "score": null,
    "created": "2026-11-25"
-  },
+  }
+ ],
+ "completed": [
   {
    "key": "FR-764",
-   "summary": "One Identity - Protecting BP snapshot ",
+   "summary": "One Identity - Protecting BP snapshot",
    "customer": "One Identity",
    "arr": 0,
    "align": "Enterprise Readiness",
    "score": 35,
-   "created": "2026-11-25"
+   "owner": "Alla Bliahrov",
+   "completed": "2026-12-01"
   },
-  {
-   "key": "FR-762",
-   "summary": "[CRWD] API keys Phase 1: schedule the API key expiry warning timer — c",
-   "customer": "No customer",
-   "arr": 0,
-   "align": "None",
-   "score": null,
-   "created": "2026-11-24"
-  },
-  {
-   "key": "FR-761",
-   "summary": "[CRWD] API keys Phase 1: manage multiple API keys in the user profile ",
-   "customer": "No customer",
-   "arr": 0,
-   "align": "None",
-   "score": null,
-   "created": "2026-11-24"
-  },
-  {
-   "key": "FR-760",
-   "summary": "[CRWD] API keys Phase 1: multiple API keys per user, expiry warnings, ",
-   "customer": "No customer",
-   "arr": 0,
-   "align": "None",
-   "score": null,
-   "created": "2026-11-24"
-  },
-  {
-   "key": "FR-759",
-   "summary": "[CRWD] API keys Phase 0: stop exposing API keys in logs and the admin ",
-   "customer": "No customer",
-   "arr": 0,
-   "align": "None",
-   "score": null,
-   "created": "2026-11-24"
-  }
- ],
- "completed": [
   {
    "key": "FR-355",
    "summary": "Policy Class End Date Warning",
@@ -5794,7 +5832,7 @@
    "score": 47,
    "owner": "Andrey Alonzov",
    "started": "2026-11-24",
-   "is_new": true
+   "is_new": false
   },
   {
    "key": "FR-719",
@@ -5918,6 +5956,51 @@
     {
      "key": "FR-607",
      "summary": "[BeyondTrust] - Additional Email Customizations"
+    }
+   ]
+  },
+  {
+   "theme": "API key security & multi-key management",
+   "fr_count": 9,
+   "customers": 1,
+   "arr": 1321652,
+   "top_score": 47,
+   "members": [
+    {
+     "key": "FR-601",
+     "summary": "[CRWD] Mask API token in user profile; reveal on"
+    },
+    {
+     "key": "FR-759",
+     "summary": "[CRWD] API keys Phase 0: stop exposing API keys "
+    },
+    {
+     "key": "FR-760",
+     "summary": "[CRWD] API keys Phase 1: multiple API keys per u"
+    },
+    {
+     "key": "FR-761",
+     "summary": "[CRWD] API keys Phase 1: manage multiple API key"
+    },
+    {
+     "key": "FR-762",
+     "summary": "[CRWD] API keys Phase 1: schedule the API key ex"
+    },
+    {
+     "key": "FR-767",
+     "summary": "[CRWD] API keys Phase 1: update the public API v"
+    },
+    {
+     "key": "FR-768",
+     "summary": "[CRWD] API keys: API v4 endpoints to list, read "
+    },
+    {
+     "key": "FR-769",
+     "summary": "[CRWD] API keys: API tests for the v4 API key en"
+    },
+    {
+     "key": "FR-771",
+     "summary": "[CRWD] API keys: EmailSender template for the AP"
     }
    ]
   },
@@ -6149,35 +6232,6 @@
     {
      "key": "FR-358",
      "summary": "Networking: improve ability to handle more segme"
-    }
-   ]
-  },
-  {
-   "theme": "CrowdStrike API key security & management",
-   "fr_count": 5,
-   "customers": 2,
-   "arr": 1321652,
-   "top_score": 47,
-   "members": [
-    {
-     "key": "FR-601",
-     "summary": "[CRWD] Mask API token in user profile; reveal on"
-    },
-    {
-     "key": "FR-759",
-     "summary": "[CRWD] API keys Phase 0: stop exposing API keys "
-    },
-    {
-     "key": "FR-760",
-     "summary": "[CRWD] API keys Phase 1: multiple API keys per u"
-    },
-    {
-     "key": "FR-761",
-     "summary": "[CRWD] API keys Phase 1: manage multiple API key"
-    },
-    {
-     "key": "FR-762",
-     "summary": "[CRWD] API keys Phase 1: schedule the API key ex"
     }
    ]
   },
@@ -6656,7 +6710,7 @@
    "members": [
     {
      "key": "FR-523",
-     "summary": "[Exclusive Networks] API to query our data"
+     "summary": "[Exclusive Networks] API to query our data "
     },
     {
      "key": "FR-411",
@@ -6678,6 +6732,23 @@
     {
      "key": "FR-216",
      "summary": "Allow End-User Invitations from Non-Default Blue"
+    }
+   ]
+  },
+  {
+   "theme": "Guided Journey section/chapter visibility",
+   "fr_count": 2,
+   "customers": 2,
+   "arr": 368777,
+   "top_score": 35,
+   "members": [
+    {
+     "key": "FR-731",
+     "summary": "Hide/Show individual Chapters and Sections - Gui"
+    },
+    {
+     "key": "FR-746",
+     "summary": "Native Collapsable Sections - GJ"
     }
    ]
   },
