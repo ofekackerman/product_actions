@@ -1,12 +1,12 @@
 {
  "meta": {
-  "week_of": "2026-12-02",
-  "open": 383,
+  "week_of": "2026-12-03",
+  "open": 378,
   "arr_total": 16006854,
   "high_threshold": 60,
   "high_count": 35,
-  "risk_count": 100,
-  "scored": 278,
+  "risk_count": 102,
+  "scored": 281,
   "customers": 125
  },
  "top15": [
@@ -84,7 +84,7 @@
   },
   {
    "key": "FR-514",
-   "summary": "[Ping Identity] [Tyler Tech] Additional Markdown lines ",
+   "summary": "[Ping Identity] [Tyler Tech] Additional Markdown lines",
    "customer": "Tyler Tech",
    "arr": 321480,
    "align": "Enterprise Readiness",
@@ -707,97 +707,6 @@
    ]
   },
   {
-   "customer": "No customer",
-   "count": 12,
-   "arr": 495000,
-   "frs": [
-    {
-     "key": "FR-528",
-     "summary": "New Instructor Console: there seems to be no way to extend a",
-     "customer": "No customer",
-     "score": 6,
-     "arr": 0
-    },
-    {
-     "key": "FR-719",
-     "summary": "[Trimble] External Meeting Link Enhancement",
-     "customer": "No customer",
-     "score": 27,
-     "arr": 495000
-    },
-    {
-     "key": "FR-724",
-     "summary": "Import VM - change the storage/transfer backend from Aspera ",
-     "customer": "No customer",
-     "score": 8,
-     "arr": 0
-    },
-    {
-     "key": "FR-726",
-     "summary": "EVOLVE MEP - CPU Clock Speed Request",
-     "customer": "No customer",
-     "score": 7,
-     "arr": 0
-    },
-    {
-     "key": "FR-759",
-     "summary": "[CRWD] API keys Phase 0: stop exposing API keys in logs and ",
-     "customer": "No customer",
-     "score": null,
-     "arr": 0
-    },
-    {
-     "key": "FR-760",
-     "summary": "[CRWD] API keys Phase 1: multiple API keys per user, expiry ",
-     "customer": "No customer",
-     "score": null,
-     "arr": 0
-    },
-    {
-     "key": "FR-761",
-     "summary": "[CRWD] API keys Phase 1: manage multiple API keys in the use",
-     "customer": "No customer",
-     "score": null,
-     "arr": 0
-    },
-    {
-     "key": "FR-762",
-     "summary": "[CRWD] API keys Phase 1: schedule the API key expiry warning",
-     "customer": "No customer",
-     "score": null,
-     "arr": 0
-    },
-    {
-     "key": "FR-767",
-     "summary": "[CRWD] API keys Phase 1: update the public API v3 credential",
-     "customer": "No customer",
-     "score": null,
-     "arr": 0
-    },
-    {
-     "key": "FR-768",
-     "summary": "[CRWD] API keys: API v4 endpoints to list, read and revoke t",
-     "customer": "No customer",
-     "score": null,
-     "arr": 0
-    },
-    {
-     "key": "FR-769",
-     "summary": "[CRWD] API keys: API tests for the v4 API key endpoints — Te",
-     "customer": "No customer",
-     "score": null,
-     "arr": 0
-    },
-    {
-     "key": "FR-771",
-     "summary": "[CRWD] API keys: EmailSender template for the API key expiry",
-     "customer": "No customer",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
    "customer": "Zscaler",
    "count": 10,
    "arr": 900000,
@@ -1030,7 +939,7 @@
   },
   {
    "customer": "Crowdstrike - Marketing AWS",
-   "count": 9,
+   "count": 8,
    "arr": 1321652,
    "frs": [
     {
@@ -1080,13 +989,6 @@
      "summary": "[CRWD] SIEM integration spike – HEC-based audit/security log",
      "customer": "Crowdstrike - Marketing AWS",
      "score": 48,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-601",
-     "summary": "[CRWD] Mask API token in user profile; reveal only via rotat",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 47,
      "arr": 1321652
     },
     {
@@ -1155,6 +1057,62 @@
    ]
   },
   {
+   "customer": "Thales",
+   "count": 7,
+   "arr": 83067,
+   "frs": [
+    {
+     "key": "FR-169",
+     "summary": "Analytic dash/report: Show who started an env between date a",
+     "customer": "Thales",
+     "score": 56,
+     "arr": 83067
+    },
+    {
+     "key": "FR-173",
+     "summary": "Analytic dash/report: Show BP/env started by specific users ",
+     "customer": "Thales",
+     "score": 54,
+     "arr": 83067
+    },
+    {
+     "key": "FR-223",
+     "summary": "Thales - Request for Virtual TPM 2.0 Support",
+     "customer": "Thales",
+     "score": 54,
+     "arr": 83067
+    },
+    {
+     "key": "FR-311",
+     "summary": "AV session recording",
+     "customer": "Thales",
+     "score": 31,
+     "arr": 83067
+    },
+    {
+     "key": "FR-685",
+     "summary": "Thales",
+     "customer": "Thales",
+     "score": null,
+     "arr": 0
+    },
+    {
+     "key": "FR-735",
+     "summary": "Connect hardware to CS via USB",
+     "customer": "Thales",
+     "score": 37,
+     "arr": 83067
+    },
+    {
+     "key": "FR-773",
+     "summary": "Ability for Team Members and Managers to delete blueprints",
+     "customer": "Thales",
+     "score": 26,
+     "arr": 83067
+    }
+   ]
+  },
+  {
    "customer": "Revalize",
    "count": 7,
    "arr": 15360,
@@ -1207,55 +1165,6 @@
      "customer": "Revalize",
      "score": null,
      "arr": 0
-    }
-   ]
-  },
-  {
-   "customer": "Thales",
-   "count": 6,
-   "arr": 83067,
-   "frs": [
-    {
-     "key": "FR-169",
-     "summary": "Analytic dash/report: Show who started an env between date a",
-     "customer": "Thales",
-     "score": 56,
-     "arr": 83067
-    },
-    {
-     "key": "FR-173",
-     "summary": "Analytic dash/report: Show BP/env started by specific users ",
-     "customer": "Thales",
-     "score": 54,
-     "arr": 83067
-    },
-    {
-     "key": "FR-223",
-     "summary": "Thales - Request for Virtual TPM 2.0 Support",
-     "customer": "Thales",
-     "score": 54,
-     "arr": 83067
-    },
-    {
-     "key": "FR-311",
-     "summary": "AV session recording",
-     "customer": "Thales",
-     "score": 31,
-     "arr": 83067
-    },
-    {
-     "key": "FR-685",
-     "summary": "Thales",
-     "customer": "Thales",
-     "score": null,
-     "arr": 0
-    },
-    {
-     "key": "FR-735",
-     "summary": "Connect hardware to CS via USB",
-     "customer": "Thales",
-     "score": 37,
-     "arr": 83067
     }
    ]
   },
@@ -1519,6 +1428,48 @@
    ]
   },
   {
+   "customer": "SAI360",
+   "count": 5,
+   "arr": 64440,
+   "frs": [
+    {
+     "key": "FR-676",
+     "summary": "SAI360",
+     "customer": "SAI360",
+     "score": null,
+     "arr": 0
+    },
+    {
+     "key": "FR-720",
+     "summary": "Do not require all collaboration tools to be on for assistan",
+     "customer": "SAI360",
+     "score": 35,
+     "arr": 64440
+    },
+    {
+     "key": "FR-727",
+     "summary": "Native integration with power automate",
+     "customer": "SAI360",
+     "score": 36,
+     "arr": 64440
+    },
+    {
+     "key": "FR-774",
+     "summary": "Webhook for when a student sends a chat",
+     "customer": "SAI360",
+     "score": 37,
+     "arr": 64440
+    },
+    {
+     "key": "FR-775",
+     "summary": "Comment box on when using Assist Me",
+     "customer": "SAI360",
+     "score": 37,
+     "arr": 64440
+    }
+   ]
+  },
+  {
    "customer": "Platform9",
    "count": 5,
    "arr": 50400,
@@ -1556,6 +1507,41 @@
      "summary": "Platform9",
      "customer": "Platform9",
      "score": null,
+     "arr": 0
+    }
+   ]
+  },
+  {
+   "customer": "No customer",
+   "count": 4,
+   "arr": 495000,
+   "frs": [
+    {
+     "key": "FR-528",
+     "summary": "New Instructor Console: there seems to be no way to extend a",
+     "customer": "No customer",
+     "score": 6,
+     "arr": 0
+    },
+    {
+     "key": "FR-719",
+     "summary": "[Trimble] External Meeting Link Enhancement",
+     "customer": "No customer",
+     "score": 27,
+     "arr": 495000
+    },
+    {
+     "key": "FR-724",
+     "summary": "Import VM - change the storage/transfer backend from Aspera ",
+     "customer": "No customer",
+     "score": 8,
+     "arr": 0
+    },
+    {
+     "key": "FR-726",
+     "summary": "EVOLVE MEP - CPU Clock Speed Request",
+     "customer": "No customer",
+     "score": 7,
      "arr": 0
     }
    ]
@@ -1861,7 +1847,7 @@
     },
     {
      "key": "FR-523",
-     "summary": "[Exclusive Networks] API to query our data ",
+     "summary": "[Exclusive Networks] API to query our data",
      "customer": "Exclusive Networks",
      "score": 41,
      "arr": 47392
@@ -2191,34 +2177,6 @@
    ]
   },
   {
-   "customer": "SAI360",
-   "count": 3,
-   "arr": 64440,
-   "frs": [
-    {
-     "key": "FR-676",
-     "summary": "SAI360",
-     "customer": "SAI360",
-     "score": null,
-     "arr": 0
-    },
-    {
-     "key": "FR-720",
-     "summary": "Do not require all collaboration tools to be on for assistan",
-     "customer": "SAI360",
-     "score": 35,
-     "arr": 64440
-    },
-    {
-     "key": "FR-727",
-     "summary": "Native integration with power automate",
-     "customer": "SAI360",
-     "score": 36,
-     "arr": 64440
-    }
-   ]
-  },
-  {
    "customer": "RIB Software",
    "count": 3,
    "arr": 52000,
@@ -2243,6 +2201,34 @@
      "customer": "RIB Software",
      "score": 30,
      "arr": 52000
+    }
+   ]
+  },
+  {
+   "customer": "Octave",
+   "count": 3,
+   "arr": 33228,
+   "frs": [
+    {
+     "key": "FR-748",
+     "summary": "Hiding \"OS credentials\"",
+     "customer": "Octave",
+     "score": 26,
+     "arr": 33228
+    },
+    {
+     "key": "FR-749",
+     "summary": "Octave",
+     "customer": "Octave",
+     "score": null,
+     "arr": 0
+    },
+    {
+     "key": "FR-776",
+     "summary": "Cloud Folders accessible to Public Cloud VMs",
+     "customer": "Octave",
+     "score": 23,
+     "arr": 33228
     }
    ]
   },
@@ -2695,27 +2681,6 @@
    ]
   },
   {
-   "customer": "Octave",
-   "count": 2,
-   "arr": 33228,
-   "frs": [
-    {
-     "key": "FR-748",
-     "summary": "Hiding \"OS credentials\"",
-     "customer": "Octave",
-     "score": 26,
-     "arr": 33228
-    },
-    {
-     "key": "FR-749",
-     "summary": "Octave",
-     "customer": "Octave",
-     "score": null,
-     "arr": 0
-    }
-   ]
-  },
-  {
    "customer": "Revvity",
    "count": 2,
    "arr": 32544,
@@ -2967,7 +2932,7 @@
    "frs": [
     {
      "key": "FR-514",
-     "summary": "[Ping Identity] [Tyler Tech] Additional Markdown lines ",
+     "summary": "[Ping Identity] [Tyler Tech] Additional Markdown lines",
      "customer": "Tyler Tech",
      "score": 72,
      "arr": 321480
@@ -3701,9 +3666,9 @@
   ],
   "counts": [
    35,
-   35,
-   106,
-   53,
+   37,
+   108,
+   52,
    14,
    24,
    11
@@ -4201,6 +4166,20 @@
      "customer": "SailPoint Technologies",
      "score": 26,
      "arr": 83424
+    },
+    {
+     "key": "FR-773",
+     "summary": "Ability for Team Members and Managers to delete blueprints",
+     "customer": "Thales",
+     "score": 26,
+     "arr": 83067
+    },
+    {
+     "key": "FR-776",
+     "summary": "Cloud Folders accessible to Public Cloud VMs",
+     "customer": "Octave",
+     "score": 23,
+     "arr": 33228
     }
    ],
    [
@@ -4945,6 +4924,20 @@
      "customer": "ExtraHop",
      "score": 37,
      "arr": 64260
+    },
+    {
+     "key": "FR-774",
+     "summary": "Webhook for when a student sends a chat",
+     "customer": "SAI360",
+     "score": 37,
+     "arr": 64440
+    },
+    {
+     "key": "FR-775",
+     "summary": "Comment box on when using Assist Me",
+     "customer": "SAI360",
+     "score": 37,
+     "arr": 64440
     }
    ],
    [
@@ -5258,7 +5251,7 @@
     },
     {
      "key": "FR-523",
-     "summary": "[Exclusive Networks] API to query our data ",
+     "summary": "[Exclusive Networks] API to query our data",
      "customer": "Exclusive Networks",
      "score": 41,
      "arr": 47392
@@ -5296,13 +5289,6 @@
      "summary": "[CRWD] SIEM integration spike – HEC-based audit/security log",
      "customer": "Crowdstrike - Marketing AWS",
      "score": 48,
-     "arr": 1321652
-    },
-    {
-     "key": "FR-601",
-     "summary": "[CRWD] Mask API token in user profile; reveal only via rotat",
-     "customer": "Crowdstrike - Marketing AWS",
-     "score": 47,
      "arr": 1321652
     },
     {
@@ -5656,7 +5642,7 @@
     },
     {
      "key": "FR-514",
-     "summary": "[Ping Identity] [Tyler Tech] Additional Markdown lines ",
+     "summary": "[Ping Identity] [Tyler Tech] Additional Markdown lines",
      "customer": "Tyler Tech",
      "score": 72,
      "arr": 321480
@@ -5674,11 +5660,11 @@
  "align": [
   {
    "label": "Enterprise Readiness",
-   "count": 169
+   "count": 172
   },
   {
    "label": "None",
-   "count": 120
+   "count": 112
   },
   {
    "label": "AI & Automation",
@@ -5696,11 +5682,11 @@
  "renew": [
   {
    "label": "<180 days",
-   "count": 99
+   "count": 101
   },
   {
    "label": "180–364",
-   "count": 49
+   "count": 50
   },
   {
    "label": "365–499",
@@ -5712,45 +5698,45 @@
   },
   {
    "label": "No date",
-   "count": 143
+   "count": 135
   }
  ],
  "new_frs": [
   {
-   "key": "FR-766",
-   "summary": "[ExtraHop] CloudShare → CTFd auto-login broker",
-   "customer": "ExtraHop",
-   "arr": 64260,
+   "key": "FR-776",
+   "summary": "Cloud Folders accessible to Public Cloud VMs",
+   "customer": "Octave",
+   "arr": 33228,
+   "align": "Enterprise Readiness",
+   "score": 23,
+   "created": "2026-12-02"
+  },
+  {
+   "key": "FR-775",
+   "summary": "Comment box on when using Assist Me",
+   "customer": "SAI360",
+   "arr": 64440,
+   "align": "Enterprise Readiness",
+   "score": 37,
+   "created": "2026-12-02"
+  },
+  {
+   "key": "FR-774",
+   "summary": "Webhook for when a student sends a chat",
+   "customer": "SAI360",
+   "arr": 64440,
    "align": "AI & Automation",
    "score": 37,
-   "created": "2026-12-01"
+   "created": "2026-12-02"
   },
   {
-   "key": "FR-767",
-   "summary": "[CRWD] API keys Phase 1: update the public API v3 credentials document",
-   "customer": "No customer",
-   "arr": 0,
-   "align": "None",
-   "score": null,
-   "created": "2026-12-01"
-  },
-  {
-   "key": "FR-768",
-   "summary": "[CRWD] API keys: API v4 endpoints to list, read and revoke the caller'",
-   "customer": "No customer",
-   "arr": 0,
-   "align": "None",
-   "score": null,
-   "created": "2026-12-01"
-  },
-  {
-   "key": "FR-769",
-   "summary": "[CRWD] API keys: API tests for the v4 API key endpoints — TestAutomati",
-   "customer": "No customer",
-   "arr": 0,
-   "align": "None",
-   "score": null,
-   "created": "2026-12-01"
+   "key": "FR-773",
+   "summary": "Ability for Team Members and Managers to delete blueprints",
+   "customer": "Thales",
+   "arr": 83067,
+   "align": "Enterprise Readiness",
+   "score": 26,
+   "created": "2026-12-02"
   },
   {
    "key": "FR-770",
@@ -5762,25 +5748,26 @@
    "created": "2026-12-01"
   },
   {
-   "key": "FR-771",
-   "summary": "[CRWD] API keys: EmailSender template for the API key expiry warning e",
-   "customer": "No customer",
-   "arr": 0,
-   "align": "None",
-   "score": null,
+   "key": "FR-766",
+   "summary": "[ExtraHop] CloudShare → CTFd auto-login broker",
+   "customer": "ExtraHop",
+   "arr": 64260,
+   "align": "AI & Automation",
+   "score": 37,
    "created": "2026-12-01"
-  },
-  {
-   "key": "FR-765",
-   "summary": "One Identity",
-   "customer": "One Identity",
-   "arr": 0,
-   "align": "None",
-   "score": null,
-   "created": "2026-11-25"
   }
  ],
  "completed": [
+  {
+   "key": "FR-601",
+   "summary": "[CRWD] Mask API token in user profile; reveal only via rotation",
+   "customer": "Crowdstrike - Marketing AWS",
+   "arr": 1321652,
+   "align": "AI & Automation",
+   "score": 47,
+   "owner": "Andrey Alonzov",
+   "completed": "2026-12-02"
+  },
   {
    "key": "FR-764",
    "summary": "One Identity - Protecting BP snapshot",
@@ -5800,40 +5787,9 @@
    "score": 27,
    "owner": "Alla Bliahrov",
    "completed": "2026-11-30"
-  },
-  {
-   "key": "FR-477",
-   "summary": "[Netskope] Generate New Class Password",
-   "customer": "Netskope",
-   "arr": 48720,
-   "align": "Cyber Vertical",
-   "score": 13,
-   "owner": null,
-   "completed": "2026-11-25"
-  },
-  {
-   "key": "FR-199",
-   "summary": "Generate New Password",
-   "customer": "Netskope (Parent)",
-   "arr": 48720,
-   "align": "Cyber Vertical",
-   "score": 46,
-   "owner": "Alla Bliahrov",
-   "completed": "2026-11-25"
   }
  ],
  "in_progress": [
-  {
-   "key": "FR-601",
-   "summary": "[CRWD] Mask API token in user profile; reveal only via rotation",
-   "customer": "Crowdstrike - Marketing AWS",
-   "arr": 1321652,
-   "align": "AI & Automation",
-   "score": 47,
-   "owner": "Andrey Alonzov",
-   "started": "2026-11-24",
-   "is_new": false
-  },
   {
    "key": "FR-719",
    "summary": "[Trimble] External Meeting Link Enhancement",
@@ -5960,51 +5916,6 @@
    ]
   },
   {
-   "theme": "API key security & multi-key management",
-   "fr_count": 9,
-   "customers": 1,
-   "arr": 1321652,
-   "top_score": 47,
-   "members": [
-    {
-     "key": "FR-601",
-     "summary": "[CRWD] Mask API token in user profile; reveal on"
-    },
-    {
-     "key": "FR-759",
-     "summary": "[CRWD] API keys Phase 0: stop exposing API keys "
-    },
-    {
-     "key": "FR-760",
-     "summary": "[CRWD] API keys Phase 1: multiple API keys per u"
-    },
-    {
-     "key": "FR-761",
-     "summary": "[CRWD] API keys Phase 1: manage multiple API key"
-    },
-    {
-     "key": "FR-762",
-     "summary": "[CRWD] API keys Phase 1: schedule the API key ex"
-    },
-    {
-     "key": "FR-767",
-     "summary": "[CRWD] API keys Phase 1: update the public API v"
-    },
-    {
-     "key": "FR-768",
-     "summary": "[CRWD] API keys: API v4 endpoints to list, read "
-    },
-    {
-     "key": "FR-769",
-     "summary": "[CRWD] API keys: API tests for the v4 API key en"
-    },
-    {
-     "key": "FR-771",
-     "summary": "[CRWD] API keys: EmailSender template for the AP"
-    }
-   ]
-  },
-  {
    "theme": "Assign/share blueprints across projects & subscriptions",
    "fr_count": 7,
    "customers": 7,
@@ -6082,7 +5993,7 @@
    "theme": "Customer-facing logs & audit trail",
    "fr_count": 7,
    "customers": 4,
-   "arr": 863292,
+   "arr": 864600,
    "top_score": 43,
    "members": [
     {
@@ -6232,35 +6143,6 @@
     {
      "key": "FR-358",
      "summary": "Networking: improve ability to handle more segme"
-    }
-   ]
-  },
-  {
-   "theme": "API key security & multi-key management",
-   "fr_count": 5,
-   "customers": 1,
-   "arr": 1321652,
-   "top_score": 47,
-   "members": [
-    {
-     "key": "FR-601",
-     "summary": "[CRWD] Mask API token in user profile; reveal on"
-    },
-    {
-     "key": "FR-759",
-     "summary": "[CRWD] API keys Phase 0: stop exposing API keys "
-    },
-    {
-     "key": "FR-760",
-     "summary": "[CRWD] API keys Phase 1: multiple API keys per u"
-    },
-    {
-     "key": "FR-761",
-     "summary": "[CRWD] API keys Phase 1: manage multiple API key"
-    },
-    {
-     "key": "FR-762",
-     "summary": "[CRWD] API keys Phase 1: schedule the API key ex"
     }
    ]
   },
